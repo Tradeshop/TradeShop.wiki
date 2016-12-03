@@ -1,4 +1,4 @@
-# TradeShop - v1.0.0 MC 1.8-1.10
+# SignShop - v1.0.0 MC 1.8-1.10
 
 ## Description
 This plugin manages how players trade one item for another. The concept behind it is very simple, you just place a chest and a sign on top, then write all the information on the sign.
