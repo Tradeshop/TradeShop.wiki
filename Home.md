@@ -1,0 +1,21 @@
+# TradeShop - v1.0.0 MC 1.8-1.10
+
+## Description
+This plugin manages how players trade one item for another. The concept behind it is very simple, you just place a chest and a sign on top, then write all the information on the sign.
+
+#### Author: Lori00 / ShanerX
+#### Version: 1.0.0
+#### Name: TradeShop
+#### Tested versions: MC-1.8.X, 1.9.X, 1.10.X
+
+
+## Downloads
+You may download the latest version from [COMING SOON].
+
+
+## Discussion
+Please post reviews on the SpigotMC resource page. Suggestions and bug reports may be sent through a PM (Private Message) on [SpigotMC](https://www.spigotmc.org/members/lori00.114070/)
+
+
+# Commands & Permissions
+A full list of commands and permissions can be found [COMING SOON].
