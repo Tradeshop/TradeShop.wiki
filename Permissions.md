@@ -7,3 +7,6 @@ Needed to create TradeShops
 ### tradeshop.help
 Needed to use _/tradeshop help_
 
+
+
+_More information will soon be added to this page_
