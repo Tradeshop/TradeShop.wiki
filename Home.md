@@ -10,7 +10,7 @@ This plugin manages how players trade one item for another. The concept behind i
 
 
 ## Downloads
-You may download the latest version from [COMING SOON].
+You may download the latest version from the [plugin's resource page on SpigotMC](https://www.spigotmc.org/resources/32762/).
 
 
 ## Discussion
