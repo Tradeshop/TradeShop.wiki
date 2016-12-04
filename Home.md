@@ -18,4 +18,4 @@ Please post reviews on the SpigotMC resource page. Suggestions and bug reports m
 
 
 # Commands & Permissions
-A full list of commands can be found [here](https://github.com/ShanerX/TradeShop/wiki/Commands), while you will find the permission's list [here].
+A full list of commands can be found [here](https://github.com/ShanerX/TradeShop/wiki/Commands), while you will find the permission's list [here](https://github.com/ShanerX/TradeShop/wiki/Permissions).
