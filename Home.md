@@ -18,4 +18,4 @@ Please post reviews on the SpigotMC resource page. Suggestions and bug reports m
 
 
 # Commands & Permissions
-A full list of commands and permissions can be found [COMING SOON].
+A full list of commands can be found [here], while you will find the permission's list [here].
