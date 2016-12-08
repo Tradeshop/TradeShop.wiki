@@ -26,3 +26,7 @@ _<p> Shows command usage instructions_</p>
 ##### /ts setup
 <p> Shows instructions to setup a TradeShop</p>
 <p>Permission: _tradeshop.setup_</p>
+
+##### /ts reload
+<p> Reload any config file.</p>
+<p>Permission: _tradeshop.admin_</p>
