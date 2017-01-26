@@ -4,6 +4,9 @@ Needed to bypass TradeShop protection, reload the config files and report bugs t
 ### tradeshop.create
 Needed to create TradeShops
 
+### tradeshop.create.infinite
+Needed to create TradeShops with unlimited supplies ("admin-shop")
+
 ### tradeshop.help
 Needed to use _/tradeshop help_
 
