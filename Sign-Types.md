@@ -10,11 +10,14 @@ This is the *normal* TradeSign:
 * The Permissions page was deprecated as of 1.5, but is still accurate for this update.
 * Link: https://github.com/SparklingComet/TradeShop/wiki/Permissions
 ### Screenshots
+*Coming soon.*
 ## [iTrade]
 ### Description
 ### Permission
 ### Screenshots
+*Coming soon.*
 ## [BiTrade]
 ### Description
 ### Permission
 ### Screenshots
+*Coming soon.*
