@@ -23,6 +23,9 @@ This shop is very similar to the [Trade](#trade) sign, except that:
 *Coming soon.*
 ## [BiTrade]
 ### Description
+* This sign is remarkably different from the other two. When right/left clicked, it behaves exactly as the [Trade](#trade) sign, but when the player ***jumps and clicks***, the trade is reversed, aka the item in the 2nd line is taken out of the player's inventory and the item which was used as currency during the regular" transaction is the item that is given to the player.
+* Currently, there is no way to create admin (*infinite*, aka ***i-***) shops that support this kind of trade.
 ### Permission
+* Once again, all the other permissions for 1.5 may be found on the [Permissions page](https://github.com/SparklingComet/TradeShop/wiki/Permissions).
 ### Screenshots
 *Coming soon.*
