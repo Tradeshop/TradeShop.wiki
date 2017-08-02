@@ -1,12 +1,12 @@
-# TradeShop- v1.4.1-BETA MC 1.8-1.12
+# TradeShop
 
 ## Description
 This plugin manages how players trade one item for another. The concept behind it is very simple, you just place a chest and a sign on top, then write all the information on the sign.
 
 #### Author: Lori00 / ShanerX
-#### Version: 1.4.1-BETA
 #### Name: TradeShop
-#### Tested versions: MC-1.8.X, 1.9.X, 1.10.X, 1.11.x, 1.12.x
+#### Version: v1.5.1
+#### Tested MC versions: MC-1.8.X, 1.9.X, 1.10.X, 1.11.x, 1.12.x
 
 
 ## Downloads
