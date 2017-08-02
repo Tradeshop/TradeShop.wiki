@@ -10,6 +10,9 @@ Needed to create TradeShops, use setup and item commands.
 ### tradeshop.create.infinite
 Needed to create TradeShops with unlimited supplies ("admin-shop")
 
+### tradeshop.create.bi
+Needed to create Bi-TradeShops, aka shops that support the two transaction directions. ("bi-shop")
+
 ### tradeshop.help
 Needed to use _/tradeshop help_
 
