@@ -13,7 +13,12 @@ This is the *normal* TradeSign:
 *Coming soon.*
 ## [iTrade]
 ### Description
+This shop is very similar to the [Trade](#trade) sign, except that:
+* the header has the constant value of ``§2[Trade]``, where "§2" stands for the dark green colour,
+* the permission used to create the sign is not ``tradeshop.create`` like for the Trade sign, but ``tradeshop.create.infinite`` as the ***i*** of ``[iTrade]`` stands for ***infinite***.
 ### Permission
+* As stated, the permission used to create the sign is ``tradeshop.create.infinite``.
+* All the other permissions may be found on the [Permissions page](https://github.com/SparklingComet/TradeShop/wiki/Permissions).
 ### Screenshots
 *Coming soon.*
 ## [BiTrade]
