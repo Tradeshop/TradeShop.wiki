@@ -1,43 +1,53 @@
 ## Base command: ``/tradeshop``
 ### /ts
-_<p> Shows command usage instructions_</p>
-<p>Permission: _none_</p>
+_Shows command usage instructions_
+
+Permission: *none*
 
 ### /ts help
-<p> Shows command arguments list</p>
-<p>Permission: ``tradeshop.help``</p>
+Shows command arguments list
+
+Permission: ``tradeshop.help``
 
 ### /ts bugs
-<p> Shows link to GitHub'S issue tracker to report bugs</p>
-<p>Permission: ``tradeshop.admin``</p>
+Shows link to GitHub'S issue tracker to report bugs
+
+Permission: ``tradeshop.admin``
 
 ### /ts setup
-<p> Shows instructions to setup a TradeShop</p>
-<p>Permission: ``tradeshop.create``</p>
+Shows instructions to setup a TradeShop
+
+Permission: ``tradeshop.create``
 
 ### /ts item
-<p> Tells player information on the held item, such as the ID and data value</p>
-<p>Permission: ``tradeshop.create``</p>
+Tells player information on the held item, such as the ID and data value (1.4.1+)
+
+Permission: ``tradeshop.create``
 
 ### /ts reload
-<p> Reload any config file.</p>
-<p>Permission: ``tradeshop.admin``</p>
+Reload any config file.
+
+Permission: ``tradeshop.admin``
 
 ### /ts addowner
-<p> Adds an owner to a sign (1.6+)</p>
-<p>Permission: _none_</p>
+Adds an owner to a sign (1.6+)
+
+Permission: *none*
 
 
 ### /ts removeowner
-<p> Removes an owner from a sign (1.6+)</p>
-<p>Permission: _none_</p>
+Removes an owner from a sign (1.6+)
+
+Permission: *none*
 
 
 ### /ts addmember
-<p> Adds a member to a sign (1.6+)</p>
-<p>Permission: _none_</p>
+Adds a member to a sign (1.6+)
+
+Permission: *none*
 
 
 ### /ts removemember
-<p> Removes a member from a sign (1.6+)</p>
-<p>Permission: _none_</p>
+Removes a member from a sign (1.6+)
+
+Permission: *none*
