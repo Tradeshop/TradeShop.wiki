@@ -1,3 +1,5 @@
+``As of 1.5, this page is officially deprecated. You may find the same (updated) content [here](https://github.com/SparklingComet/TradeShop/wiki/1.5-Release-notes) and [here](https://github.com/SparklingComet/TradeShop/wiki/Sign-Types/).``
+
 ### tradeshop.admin
 Needed to bypass TradeShop protection, reload the config files and report bugs through the in-game link.
 
