@@ -11,7 +11,6 @@ This flag is usually reserved to members of the dev team.
 
 An example of the usage for this label is issue #22.
 ## Bug
-### PRs
 ### Issues
 Is used to identify issues opened by end users, external collaborators or official dev team users that contain bug reports and request patches.
 ### PRs
