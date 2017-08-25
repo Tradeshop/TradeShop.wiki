@@ -24,3 +24,8 @@ Is often used in conjunction with the *on hold*/*rejected* labels.
 Marks PRs that represent an attempt of improving the code quality or performance without changes I'm the program's semantics.
 ### Issues
 *N/A*
+## Duplicate
+### PRs
+Labels duplicate PRs.
+### Issues
+Labels duplicate issues.
