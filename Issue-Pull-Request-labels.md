@@ -41,3 +41,10 @@ Marks pull-requests with new, not sufficiently tested features (BETA).
 The label is supposed to be removed once the feature has reached enough tests and is no longer in BETA stage.
 ### Issues
 *N/A*
+## Feature
+### PRs
+Is applied to PRs that want to merge changes containing new features.
+
+Usually, when such a PR is merged, a minor update is released, which means that the second digit in the versioning string (x.Y.z-BUILD) is increased while the third one is reset.
+### Issues
+Is applied to issues containing new feature suggestions.
