@@ -84,3 +84,12 @@ Is often used in conjunction with *needs help* and *on hold*.
 Is applied to PRs which are considered in hold (speaking in terms of the reviewing/approval process) because they require another PR to be implemented first, or because the author requested it to be marked as such because of delays in patching one or more problems.
 ### Issues
 *N/A*
+## Rejected
+### PRs
+Marks PRs which go beyond scope or fail to patch issues/comply with the project's standards.
+
+Sometimes used in with the *invalid* label, as well as the (deprecated) *wontfix* label or the more specific *duplicate* tag.
+### Issues
+Marks issues which go beyond scope or contain other problems which do propose impossible suggestions.
+
+Sometimes used in with the *invalid* label, as well as the (deprecated) *wontfix* label and the more specific *duplicate* tag.
