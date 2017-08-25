@@ -53,3 +53,15 @@ Is applied to issues containing new feature suggestions.
 Labels PRs which are proposing patched that attempt to fix one or more bug.
 ### Issues
 *N/A*
+## Help wanted
+### PRs
+Identifies PRs that need testing, reviewing or other kind of feedback by the community and the dev team.
+### Issues
+Identifies issues containing questions from people.
+## Incomplete
+### PRs
+Marks PRs that are not complete. Usually, incomplete PRs are submitted because the collaborator is in need of feedback or simply wishes to show what they are working on.
+
+This label is often used in conjunction with the *on hold* label.
+### Issues
+*N/A*
