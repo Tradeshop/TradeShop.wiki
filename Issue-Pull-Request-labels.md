@@ -10,10 +10,17 @@ Is applied role issues that are usually locked and simply serve the purpose of s
 This flag is usually reserved to members of the dev team.
 
 An example of the usage for this label is issue [#23](https://github.com/SparklingComet/TradeShop/issues/23).
+# PRs
+*N/A*
 ## Bug
 ### Issues
 Is used to identify issues opened by end users, external collaborators or official dev team users that contain bug reports and request patches.
 ### PRs
 Is used to warn the community and international collaborators about bugs and similar issues inside and PR.
 
-Is often used in conjunction with the *on hold* and *rejected* labels.
+Is often used in conjunction with the *on hold*/*rejected* labels.
+## Cleanup
+### PRs
+Marks PRs that represent an attempt of improving the code quality or performance without changes I'm the program's semantics.
+### Issues
+*N/A*
