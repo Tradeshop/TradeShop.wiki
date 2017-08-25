@@ -29,3 +29,8 @@ Marks PRs that represent an attempt of improving the code quality or performance
 Labels duplicate PRs.
 ### Issues
 Labels duplicate issues.
+## Enhancement
+### PRs
+Is applied to requests merging of an implementation for an enhancement of an already existing feature.
+### Issues
+Is applied to requests of enhancements of already existing features.
