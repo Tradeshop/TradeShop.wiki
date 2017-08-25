@@ -79,3 +79,8 @@ Identifies PRs which have not been tested enough yet.
 Is often used in conjunction with *needs help* and *on hold*.
 ### Issues
 *N/A*
+## On hold
+### PRs
+Is applied to PRs which are considered in hold (speaking in terms of the reviewing/approval process) because they require another PR to be implemented first, or because the author requested it to be marked as such because of delays in patching one or more problems.
+### Issues
+*N/A*
