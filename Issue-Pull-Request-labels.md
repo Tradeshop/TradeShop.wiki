@@ -10,7 +10,7 @@ Is applied role issues that are usually locked and simply serve the purpose of s
 This flag is usually reserved to members of the dev team.
 
 An example of the usage for this label is issue [#23](https://github.com/SparklingComet/TradeShop/issues/23).
-# PRs
+### PRs
 *N/A*
 ## Bug
 ### Issues
