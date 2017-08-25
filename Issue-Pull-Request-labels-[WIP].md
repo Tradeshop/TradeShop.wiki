@@ -3,7 +3,7 @@ Most Pull-Requests (PR) and issues are given labels that serve the purpose of ke
 This form of metadata speeds up the work immensely and permits faster feature implementations and patches/bug fixes to be released. Below is a list of all (current) labels, their description and use.
 
 # Usage
-## **announcement**
+## Announcement
 ### Issues
 Is applied role issues that are usually locked and simply serve the purpose of spreading information and news.
 
@@ -11,4 +11,9 @@ This flag is usually reserved to members of the dev team.
 
 An example of the usage for this label is issue #22.
 ### PRs
-*N/A*
+### Issues
+Is used to identify issues opened by end users, external collaborators or official dev team users that contain bug reports and request patches.
+### PRs
+Is used to warn the community and international collaborators about bugs and similar issues inside and PR.
+
+Is often used in conjunction with the *on hold* and *rejected* labels.
