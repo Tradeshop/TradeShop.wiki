@@ -14,7 +14,7 @@ An example of the usage for this label is issue [#23](https://github.com/Sparkli
 *N/A*
 ## Bug
 ### Issues
-Is used to identify issues opened by end users, external collaborators or official dev team users that contain bug reports and request patches.
+Is used to identify issues opened by end users, external collaborators or official dev team users that contain bug reports and/or request patches.
 ### PRs
 Is used to warn the community and international collaborators about bugs and similar issues inside and PR.
 
@@ -48,3 +48,8 @@ Is applied to PRs that want to merge changes containing new features.
 Usually, when such a PR is merged, a minor update is released, which means that the second digit in the versioning string (x.Y.z-BUILD) is increased while the third one is reset.
 ### Issues
 Is applied to issues containing new feature suggestions.
+## Fix
+### PRs
+Labels PRs which are proposing patched that attempt to fix one or more bug.
+### Issues
+*N/A*
