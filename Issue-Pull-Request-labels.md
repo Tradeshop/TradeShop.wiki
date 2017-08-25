@@ -34,7 +34,7 @@ Labels duplicate issues.
 Is applied to requests merging of an implementation for an enhancement of an already existing feature.
 ### Issues
 Is applied to requests of enhancements of already existing features.
-## experimental
+## Experimental
 ### PRs
 Marks pull-requests with new, not sufficiently tested features (BETA).
 
