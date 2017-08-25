@@ -65,13 +65,6 @@ Marks PRs that are not complete. Usually, incomplete PRs are submitted because t
 This label is often used in conjunction with the *on hold* label.
 ### Issues
 *N/A*
-## Invalid
-### PRs
-*N/A*
-### Issues
-Marks an issue's content as invalid.
-
-This is usually used in case of issue-spamming rather than denying a suggestion or a bug report, as the *rejected* label is used in that case.
 ## Needs testing
 ### PRs
 Identifies PRs which have not been tested enough yet.
