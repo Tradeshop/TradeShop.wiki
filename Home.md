@@ -1,4 +1,4 @@
-# TradeShop
+# The TradeShop Pugin
 
 ## Description
 This plugin manages how players trade one item for another. The concept behind it is very simple, you just place a chest and a sign on top, then write all the information on the sign.
