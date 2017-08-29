@@ -2,6 +2,7 @@
 * Added in 1.6* (Not yet released!)
 
 # ``messages.yml``
+```yaml
 invalid-arguments: '&eTry &6/tradeshop help &eto display help!'
 no-command-permission: '&aYou do not have permission to execute this command'
 setup-help: "\n&2Setting up a TradeShop is easy! Just make sure to follow these steps:\n\
@@ -20,3 +21,4 @@ on-trade: '&aYou have traded your&e {AMOUNT2} {ITEM2} &a for &e {AMOUNT1} {ITEM1
 insufficient-items: '&cYou do not have &e {AMOUNT2} {ITEM2}&c!'
 shop-empty: '&cThis TradeShop does not have &e {AMOUNT1} {ITEM1}&c!'
 confirm-trade: '&eTrade &6 {AMOUNT1} {ITEM1} &e for &6 {AMOUNT2} {ITEM2} &e?'
+```
