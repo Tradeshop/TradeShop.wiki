@@ -1,5 +1,5 @@
 # ``config.yml``
-* Added in 1.6* (Not yet released!)
+*Added in 1.6* (Not yet released!)
 
 # ``messages.yml``
 ```yaml
