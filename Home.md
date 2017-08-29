@@ -1,6 +1,4 @@
-# The TradeShop Pugin
-
-## Description
+# Description
 This plugin manages how players trade one item for another. The concept behind it is very simple, you just place a chest and a sign on top, then write all the information on the sign.
 
 #### Author: Lori00 / KillerOfPie
@@ -10,11 +8,11 @@ This plugin manages how players trade one item for another. The concept behind i
 <pre>    Note: TradeShop v1.6.0+ does NOT support MC 1.8.x and below!</pre>
 
 
-## Downloads
+# Downloads
 You may download the latest version from the [plugin's resource page on SpigotMC](https://www.spigotmc.org/resources/32762/).
 
 
-## Discussion
+# Discussion
 Please post reviews on the SpigotMC resource page. Suggestions and bug reports may be sent through a PM (Private Message) on [SpigotMC](https://www.spigotmc.org/members/lori00.114070/)
 
 
