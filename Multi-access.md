@@ -11,4 +11,4 @@ See the
 
 ## Conflicts
 * Plugins that modify the chest inventory's title may cause conflicts. If you see errors and think it may be because of this, contact us to be sure and downgrade to 1.5.2 (latest supported version for such plugins).
-* As of 1.6.0, CraftBukkit/Spigot (and their forks) are **no longer compatible!** We will **not** accept reports about this nor will this be fixed. Read the [1.6 Release notes](https://github.com/SparklingComet/TradeShop/wiki/1.6-Release-notes) for more information.
+* As of 1.6.0, **CraftBukkit/Spigot 1.8** (and their forks) are **no longer compatible!** We will **not** accept reports about this nor will this be fixed. Read the [1.6 Release notes](https://github.com/SparklingComet/TradeShop/wiki/1.6-Release-notes) for more information.
