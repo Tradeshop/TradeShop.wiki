@@ -1,1 +1,1 @@
-<a href="https://www.spigotmc.org/resources/tradeshop-new-powerful-trading-solution-w-signs-and-chests.32762/"><img src="http://i.imgur.com/g4vqmyY.jpg"/></a> © 2016-2017 | SparklingComet & KillerOfPie | Apache License v2.0
+<a href="https://www.spigotmc.org/resources/tradeshop-new-powerful-trading-solution-w-signs-and-chests.32762/">© 2016-2017 | SparklingComet & KillerOfPie | Apache License v2.0</a>
