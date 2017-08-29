@@ -5,15 +5,15 @@ You may download the latest version [here](https://www.spigotmc.org/resources/32
 You may contact the author for any reason [on SpigotMC](https://www.spigotmc.org/members/114070/) or [on GitHub](https://github.com/SparklingComet/TradeShop/issues/new).
 
 ## Wiki Index
-* Home
-* Release notes
-  * 1.5 Release notes
-  * 1.6 Release notes
+* [Home](https://github.com/SparklingComet/TradeShop/wiki)
+* [Releases](https://www.spigotmc.org/resources/tradeshop-new-powerful-trading-solution-w-signs-and-chests.32762/updates)
+  * [1.5 Release notes](https://github.com/SparklingComet/TradeShop/wiki/1.5-Release-notes)
+  * [1.6 Release notes](https://github.com/SparklingComet/TradeShop/wiki/1.6-Release-notes)
 * Features
-  * Commands
-  * Permissions
-  * Multi-access
-  * Sign Types
+  * [Commands](https://github.com/SparklingComet/TradeShop/wiki/Commands)
+  * [Permissions](https://github.com/SparklingComet/TradeShop/wiki/Permissions)
+  * [Multi-access](https://github.com/SparklingComet/TradeShop/wiki/Multi-access)
+  * [Sign Types](https://github.com/SparklingComet/TradeShop/wiki/Sign-Types)
 * Configuration help
 * Contributing
-  * Issue & Pull-Request labels
+  * [Issue & Pull-Request labels](https://github.com/SparklingComet/TradeShop/wiki/Issue-&-Pull-Request-labels)
