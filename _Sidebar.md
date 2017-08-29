@@ -17,7 +17,7 @@ You may contact the author for any reason [on SpigotMC](https://www.spigotmc.org
   * [Multi-access](https://github.com/SparklingComet/TradeShop/wiki/Multi-access)
   * [Sign Types](https://github.com/SparklingComet/TradeShop/wiki/Sign-Types)
 * Guides
-  * Configuration Help
+  * [Configuration Help](https://github.com/SparklingComet/TradeShop/wiki/Configuration-Help)
   * TradeShop Setup
 * Contributing
   * [Issue & Pull-Request labels](https://github.com/SparklingComet/TradeShop/wiki/Issue-&-Pull-Request-labels)
