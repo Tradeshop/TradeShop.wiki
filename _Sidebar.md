@@ -19,5 +19,5 @@ You may contact the author for any reason [on SpigotMC](https://www.spigotmc.org
 * Guides
   * [Configuration Help](https://github.com/SparklingComet/TradeShop/wiki/Configuration-Help)
   * TradeShop Setup (*WIP*)
-* Contributing
+* [Contributing](https://github.com/SparklingComet/TradeShop/blob/master/CONTRIBUTING.md)
   * [Issue & Pull-Request labels](https://github.com/SparklingComet/TradeShop/wiki/Issue-&-Pull-Request-labels)
