@@ -1,7 +1,7 @@
 ## Downloads
-You may download the latest version [here](https://www.spigotmc.org/resources/32762/).
-
-You may also clone the whole wiki to your computer with the command ``git clone https://github.com/SparklingComet/TradeShop.wiki.git``.
+- You may download the latest version [here](https://www.spigotmc.org/resources/32762/).
+- You may clone the source with the command `git clone https://github.com/SparklingComet/TradeShop.git`
+- You may also clone the whole wiki to your computer with the command ``git clone https://github.com/SparklingComet/TradeShop.wiki.git``.
 
 ## Contact
 You may contact the author for any reason [on SpigotMC](https://www.spigotmc.org/members/114070/) or [on GitHub](https://github.com/SparklingComet/TradeShop/issues/new).
