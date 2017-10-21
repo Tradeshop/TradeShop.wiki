@@ -1,4 +1,4 @@
-## Base command: ``/tradeshop``
+## Base command: ``/tradeshop`` or ``/ts``
 ### /ts
 _Shows command usage instructions_
 
