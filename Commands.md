@@ -27,7 +27,7 @@
     <td>/ts item</td>
     <td>tradeshop.create</td>
     <td>Shows player what item they are holding<br /> 
-        and how to put on shop sign</td>
+        and how to put on a shop sign</td>
   </tr>
   <tr>
     <td>/ts bugs</td>
