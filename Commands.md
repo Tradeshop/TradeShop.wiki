@@ -74,6 +74,11 @@
     <td>Shows all custom items</td>
   </tr>
   <tr>
+    <td>/ts getCI</td>
+    <td>tradeshop.admin</td>
+    <td>Give player the named custom item</td>
+  </tr>
+  <tr>
     <td>/ts reload</td>
     <td>tradeshop.admin</td>
     <td>Reloads config files</td>
