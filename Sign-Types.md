@@ -1,5 +1,3 @@
-*The intruduction of this page officially makes [Wiki - Permissions](https://github.com/SparklingComet/TradeShop/wiki/Permissions) deprecated. Read the [1.5 Release notes](https://github.com/SparklingComet/TradeShop/wiki/1.5-Release-notes) for more information on the 1.5 update.*
-
 ## [Trade]
 ### Description
 This is the *normal* TradeSign:
