@@ -1,4 +1,4 @@
-Custom Items (Introduced in [update 1.7.0](https://github.com/SparklingComet/TradeShop/wiki/1.7-Release-notes)) allows server owners to create custom items that can be used in trades
+Custom Items (Introduced in [update 1.7.0](1.7-Release-notes)) allows server owners to create custom items that can be used in trades
 
 ## How to Use
 Simply use the name of the custom item in place of the item material on any trade sign.<br />
@@ -7,14 +7,14 @@ If you wanted to receive this item the 3<sup>rd</sup> line of the sign would be 
 
 ## Related Config
 * `allow-custom-illegal-items:` 
-  - Whether or not to allow Custom Items when they use a [Illegal Item](https://github.com/SparklingComet/TradeShop/wiki/Illegal-Items)
+  - Whether or not to allow Custom Items when they use a [Illegal Item](Illegal-Items)
 * `customitems.yml` 
   - List of all custom items on the server.
   - It is recommended that you not edit this unless you know what you are doing. <br />
 Items can be added and deleted from within the game using commands.
 
 ## Related Commands
-All commands can be seen on the [Commands Page](https://github.com/SparklingComet/TradeShop/wiki/Commands)
+All commands can be seen on the [Commands Page](Commands)
 * `/ts getCustomItems`
   - Shows list of all custom items on server
 * `/ts addItem <Item Name>`
@@ -23,9 +23,9 @@ All commands can be seen on the [Commands Page](https://github.com/SparklingCome
   - Removes specified item from config
 
 ## More information
-* [1.7 Release notes](https://github.com/SparklingComet/TradeShop/wiki/1.7-Release-notes)
-* [Commands](https://github.com/SparklingComet/TradeShop/wiki/Commands)
-* [Illegal Items](https://github.com/SparklingComet/TradeShop/wiki/Illegal-Items)
+* [1.7 Release notes](1.7-Release-notes)
+* [Commands](Commands)
+* [Illegal Items](Illegal-Items)
 * [Bukkit Materials](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html)
 
 ## Conflicts
