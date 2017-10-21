@@ -1,4 +1,4 @@
-Illegal Trades (Introduced in [update 1.7.0](https://github.com/SparklingComet/TradeShop/wiki/1.7-Release-notes)) allows server owners to restrict the trade of certain [materials](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html) on the server
+Illegal Items(Introduced in [update 1.7.0](https://github.com/SparklingComet/TradeShop/wiki/1.7-Release-notes)) allows server owners to restrict the trade of certain [materials](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html) on the server
 
 ## Related Config Settings
 * `illegal-items:` 
