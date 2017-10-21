@@ -13,13 +13,14 @@ You may contact the author for any reason [on SpigotMC](https://www.spigotmc.org
   * [1.6 Release notes](1.6-Release-notes)
   * [1.7 Release notes](1.7-Release-notes)
 * Features
-  * [Commands](Commands)
-  * [Permissions](Permissions)
   * [Multi-access](Multi-access)
   * [Sign Types](Sign-Types)
   * [Custom Items](Custom-Items)
   * [Potions](Potions)
   * [Illegal Items](Illegal-Items)
+* References
+  * [Commands](Commands)
+  * [Permissions](Permissions)
 * Guides
   * [Configuration Help](Configuration-Help)
   * [TradeShop Setup](TradeShop-Setup)
