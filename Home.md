@@ -3,7 +3,7 @@ This plugin manages how players trade one item for another. The concept behind i
 
 #### Author: Lori00 / KillerOfPie
 #### Name: TradeShop
-#### Version: 1.7.0
+#### Version: 1.7.0-BETA
 #### Tested MC versions: MC-1.8.X, 1.9.X, 1.10.X, 1.11.x, 1.12.x
 <pre>    Note: TradeShop v1.6.0+ does NOT support MC 1.8.x and below!</pre>
 
