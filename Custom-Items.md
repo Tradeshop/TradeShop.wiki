@@ -26,7 +26,6 @@ All commands can be seen on the [Commands Page](Commands)
 * [1.7 Release notes](1.7-Release-notes)
 * [Commands](Commands)
 * [Illegal Items](Illegal-Items)
-* [Bukkit Materials](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html)
 
 ## Conflicts
 * None
