@@ -18,6 +18,7 @@ You may contact the author for any reason [on SpigotMC](https://www.spigotmc.org
   * [Custom Items](Custom-Items)
   * [Potions](Potions)
   * [Illegal Items](Illegal-Items)
+  * [Multi Trade](Multi-Trade)
 * References
   * [Commands](Commands)
   * [Permissions](Permissions)
