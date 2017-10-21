@@ -1,53 +1,81 @@
-## Base command: ``/tradeshop`` or ``/ts``
-### /ts
-_Shows command usage instructions_
+## Base command: `/tradeshop` or `/ts`
+\<P> = Player name <BR />
+\<N> = Item Name
 
-Permission: *none*
-
-### /ts help
-Shows command arguments list
-
-Permission: ``tradeshop.help``
-
-### /ts bugs
-Shows link to GitHub'S issue tracker to report bugs
-
-Permission: ``tradeshop.admin``
-
-### /ts setup
-Shows instructions to setup a TradeShop
-
-Permission: ``tradeshop.create``
-
-### /ts item
-Tells player information on the held item, such as the ID and data value (1.4.1+)
-
-Permission: ``tradeshop.create``
-
-### /ts reload
-Reload any config file.
-
-Permission: ``tradeshop.admin``
-
-### /ts addowner
-Adds an owner to a sign (1.6+)
-
-Permission: *none*
-
-
-### /ts removeowner
-Removes an owner from a sign (1.6+)
-
-Permission: *none*
-
-
-### /ts addmember
-Adds a member to a sign (1.6+)
-
-Permission: *none*
-
-
-### /ts removemember
-Removes a member from a sign (1.6+)
-
-Permission: *none*
+<table>
+  <tr>
+    <th>Command</th>
+    <th>Permission</th>
+    <th>Usage</th>
+  </tr>
+  <tr>
+    <td>/ts</td>
+    <td>None</td>
+    <td>Shows  command usage</td>
+  </tr>
+  <tr>
+    <td>/ts help</td>
+    <td>tradeshop.help</td>
+    <td>Shows plugin commands</td>
+  </tr>
+  <tr>
+    <td>/ts setup</td>
+    <td>tradeshop.create</td>
+    <td>Shows shop creation instructions</td>
+  </tr>
+  <tr>
+    <td>/ts item</td>
+    <td>tradeshop.create</td>
+    <td>Shows player what item they are holding and how to put on shop</td>
+  </tr>
+  <tr>
+    <td>/ts bugs</td>
+    <td>None</td>
+    <td>Shows link to GitHub issue tracker</td>
+  </tr>
+  <tr>
+    <td>/ts addOwner &lt;P&gt;</td>
+    <td>None</td>
+    <td>Adds an owner to a shop</td>
+  </tr>
+  <tr>
+    <td>/ts removeOwner &lt;P&gt;</td>
+    <td>None</td>
+    <td>Removes an owner from a shop</td>
+  </tr>
+  <tr>
+    <td>/ts addMember &lt;P&gt;</td>
+    <td>None</td>
+    <td>Adds a member to a shop</td>
+  </tr>
+  <tr>
+    <td>/ts removeMember &lt;P&gt;</td>
+    <td>None</td>
+    <td>Removes a member from a shop</td>
+  </tr>
+  <tr>
+    <td>/ts who</td>
+    <td>tradeshop.who</td>
+    <td>Shows owners and members of a shop</td>
+  </tr>
+  <tr>
+    <td>/ts addItem &lt;N&gt;</td>
+    <td>tradeshop.admin</td>
+    <td>Adds a custom item</td>
+  </tr>
+  <tr>
+    <td>/ts removeItem &lt;N&gt;</td>
+    <td>tradeshop.admin</td>
+    <td>Removes a custom item</td>
+  </tr>
+  <tr>
+    <td>/ts getCustomItems</td>
+    <td>tradeshop.admin</td>
+    <td>Shows all custom items</td>
+  </tr>
+  <tr>
+    <td>/ts reload</td>
+    <td>tradeshop.admin</td>
+    <td>Reloads config files</td>
+  </tr>
+</table>
