@@ -17,5 +17,5 @@ Setting up a TradeShop is easy: the only thing you have to do is follow these st
     - May be skipped 
     - This step may be skipped if you wish to create an “ITrade” or “Admin” shop.
 
-* *More information on what to put on the sogn may be found on the [Sign Types](https://github.com/SparklingComet/TradeShop/wiki/Sign-Types) article.*
+* *More information on what to put on the sign may be found on the [Sign Types](Sign-Types) article.*
 * *You may find screenshots on that page as well.*
