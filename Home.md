@@ -18,3 +18,8 @@ Please post reviews on the SpigotMC resource page. Suggestions and bug reports m
 
 # Commands & Permissions
 A full list of commands can be found [here](https://github.com/ShanerX/TradeShop/wiki/Commands), while you will find the permission's list [here](https://github.com/ShanerX/TradeShop/wiki/Permissions).
+
+```
+For the sake of updating the plugin, Minecraft 1.8 support has been removed in past updates and will not be added again. If you are running a server with outdated software you will have to stick to older plugin versions which will have bugs we have already patched.
+Please do not ask us to issue patches for Minecraft 1.8.
+```
