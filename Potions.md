@@ -1,4 +1,4 @@
-Potions(Introduced in [update 1.7.0](https://github.com/SparklingComet/TradeShop/wiki/1.7-Release-notes)) can now be directly specified on a trade sign just like [Custom Items](https://github.com/SparklingComet/TradeShop/wiki/Custom-Items)
+Potions(Introduced in [update 1.7.0](https://github.com/SparklingComet/TradeShop/wiki/1.7-Release-notes), removed in [update 2.0.0](https://github.com/SparklingComet/TradeShop/wiki/2.0-Release-notes)) can now be directly specified on a trade sign just like [Custom Items](https://github.com/SparklingComet/TradeShop/wiki/Custom-Items)
 
 ## How to Use
 The easiest way to get the name for a potion will be to use the `/ts item` command while holding the potion.
