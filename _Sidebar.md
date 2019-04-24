@@ -18,9 +18,10 @@ You may contact the author for any reason [on SpigotMC](https://www.spigotmc.org
   * [Multi-access](Multi-access)
   * [Sign Types](Sign-Types)
   * [Custom Items](Custom-Items)
-  * [Potions](Potions)
   * [Illegal Items](Illegal-Items)
   * [Multi Trade](Multi-Trade)
+* Vault (Outdated/Removed Features)
+  * [Potions](Potions)
 * References
   * [Commands](Commands)
   * [Permissions](Permissions)
