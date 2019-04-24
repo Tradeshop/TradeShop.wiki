@@ -1,4 +1,8 @@
 ## [Trade]
+
+<details>
+<summary>Expand for information</summary>
+
 ### Description
 This is the *normal* TradeSign:
 * The first line of the sign is constant, and contains the text ``§2[Trade]``, where "§2" stands for the dark green colour. * When the player does not spell it this way, the input will be replaced by that sample.
@@ -8,7 +12,14 @@ This is the *normal* TradeSign:
 * All permissions may be found on the [Permissions](Permissions) page.
 ### Screenshots
 *Coming soon.*
+
+</details>
+
 ## [iTrade]
+
+<details>
+<summary>Expand for information</summary>
+
 ### Description
 This shop is very similar to the [Trade](#trade) sign, except that:
 * the header has the constant value of ``§2[Trade]``, where "§2" stands for the dark green colour,
@@ -17,7 +28,14 @@ This shop is very similar to the [Trade](#trade) sign, except that:
 * All permissions may be found on the [Permissions](Permissions) page.
 ### Screenshots
 *Coming soon.*
+
+</details>
+
 ## [BiTrade]
+
+<details>
+<summary>Expand for information</summary>
+
 ### Description
 * This sign is remarkably different from the other two. When right clicked, it behaves exactly as the [Trade](#trade) sign, but when the player ***left clicks***, the trade is reversed, aka the item in the 2nd line is taken out of the player's inventory and the item which was used as currency during the regular" transaction is the item that is given to the player.
 * Currently, there is no way to create admin (*infinite*, aka ***i-***) shops that support this kind of trade.
@@ -25,3 +43,5 @@ This shop is very similar to the [Trade](#trade) sign, except that:
 * All permissions may be found on the [Permissions](Permissions) page.
 ### Screenshots
 *Coming soon.*
+
+</details>
