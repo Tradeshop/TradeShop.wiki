@@ -7,11 +7,18 @@
 This is the *normal* TradeSign:
 * The first line of the sign is constant, and contains the text ``§2[Trade]``, where "§2" stands for the dark green colour. * When the player does not spell it this way, the input will be replaced by that sample.
 * The second and third lines contain the details concerning the transaction, the second line being the item that will pass from the chest to the player and the third one the item used as "currency". The screenshots below will show the exact usage.
-* As of version 1.5, the last lign of the sign does no longer have to contain the name of the owner. Older signs are still supported as backwards compatibility is a key feature of 1.5 & 1.6. Read the [1.5 Release notes](https://github.com/SparklingComet/TradeShop/wiki/1.5-Release-notes) for more information.
+* As of version 1.5, the last line of the sign no longer hasto contain the name of the owner. Older signs are still supported as backwards compatibility is a key feature of 1.5 & 1.6. Read the [1.5 Release notes](https://github.com/SparklingComet/TradeShop/wiki/1.5-Release-notes) for more information.
 ### Permission
 * All permissions may be found on the [Permissions](Permissions) page.
 ### Screenshots
 *Coming soon.*
+### Related Config Settings
+* `tradeshop.header:` 
+  - Default: Trade
+  - Change this to what you want the header of a 'Trade' shop sign to be
+* `tradeshop.allow-explode:` 
+  - Default: false
+  - Change to true to allow the sign to be destroyed by explosions
 
 </details>
 
@@ -28,6 +35,16 @@ This shop is very similar to the [Trade](#trade) sign, except that:
 * All permissions may be found on the [Permissions](Permissions) page.
 ### Screenshots
 *Coming soon.*
+### Related Config Settings
+* `tradeshop.header:` 
+  - Default: iTrade
+  - Change this to what you want the header of a 'iTrade' shop sign to be
+* `tradeshop.allow-explode:` 
+  - Default: false
+  - Change to true to allow the sign to be destroyed by explosions
+* `itradeshop.owner:`
+  - Default: Server Shop
+  - Change this to what you want the shop to show as its Owner
 
 </details>
 
@@ -43,5 +60,12 @@ This shop is very similar to the [Trade](#trade) sign, except that:
 * All permissions may be found on the [Permissions](Permissions) page.
 ### Screenshots
 *Coming soon.*
+### Related Config Settings
+* `bitradeshop.header:` 
+  - Default: Trade
+  - Change this to what you want the header of a 'BiTrade' shop sign to be
+* `bitradeshop.allow-explode:` 
+  - Default: false
+  - Change to true to allow the sign to be destroyed by explosions
 
 </details>
