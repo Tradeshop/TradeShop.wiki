@@ -19,7 +19,7 @@ You may contact the author for any reason [on SpigotMC](https://www.spigotmc.org
   * [Sign Types](Sign-Types)
   * [Custom Items](Custom-Items)
   * [Illegal Items](Illegal-Items)
-  * [Multi Trade](Multi-Trade)
+  * [Multiply Trade](Multiply-Trade)
 * Vault (Outdated/Removed Features)
   * [Potions](Potions)
 * References
