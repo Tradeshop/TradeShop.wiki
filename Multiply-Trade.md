@@ -1,4 +1,4 @@
-There are 2 types of Multi trades players can use to trade items more easily, and they work on all trade signs.
+There are 2 ways that players can Multiply trades, and they work on all trade signs. Both can individually be Enabled/Disabled in the config.
 
 ## Double Trade
 This simply doubles the trade, and all the player has to do is **Shift** and click on the sign like normal.
