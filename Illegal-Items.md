@@ -4,7 +4,7 @@ Illegal Items(Introduced in [update 1.7.0](1.7-Release-notes)) allows server own
 * `illegal-items:` 
   - List of [material](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html) names that are not allowed to be used in trades
 * `allow-custom-illegal-items:` 
-  - Whether or not to allow [Custom Items](Custom-Items) when they use a Illegal [material](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html)
+  - Whether or not to allow [Custom Items](Custom-Items-Pre-2.0) when they use a Illegal [material](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html)
 
 ## More information
 * [1.7 Release notes](1.7-Release-notes)
