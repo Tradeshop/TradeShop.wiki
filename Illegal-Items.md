@@ -8,7 +8,7 @@ Illegal Items(Introduced in [update 1.7.0](1.7-Release-notes)) allows server own
 
 ## More information
 * [1.7 Release notes](1.7-Release-notes)
-* [Custom Items](Custom-Items)
+* [Custom Items](Custom-Items-Pre-2.0)
 * [Bukkit Materials](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html)
 
 ## Conflicts
