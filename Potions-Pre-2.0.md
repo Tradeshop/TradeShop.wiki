@@ -64,7 +64,7 @@ Then just add them all together, here are some examples. <BR />
 
 ## More information
 * [1.7 Release notes](https://github.com/SparklingComet/TradeShop/wiki/1.7-Release-notes)
-* [Custom Items](https://github.com/SparklingComet/TradeShop/wiki/Custom-Items)
+* [Custom Items](https://github.com/SparklingComet/TradeShop/wiki/Custom-Items-Pre-2.0)
 * [Commands](https://github.com/SparklingComet/TradeShop/wiki/Commands)
 
 ## Conflicts
