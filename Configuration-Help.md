@@ -10,7 +10,7 @@ allowed-shops:
 - TRAPPED_CHEST
 - SHULKER
 
-# Directions a allowed shop can be from a sign. Allowed directions are:
+# Directions an allowed shop can be from a sign. Allowed directions are:
 # Up, Down, North, East, South, West
 allowed-directions:
 - DOWN
@@ -169,22 +169,4 @@ amount-not-num: '&cYou should have an amount before each item.'
 # Text to display when a shop could not be traded with due to improper formatting
 buy-failed-sign: '&cThis shop sign does not seem to be formatted correctly, please
   notify the owner.'
-```
-
-# customitems.yml
-```yaml
-#
-#
-# Be very careful when editing this file, improper changes could cause errors!!
-#
-#
-Key:
-  type: TRIPWIRE_HOOK
-  meta:
-    ==: ItemMeta
-    meta-type: UNSPECIFIC
-    display-name: Key
-    lore:
-    - '&aThe key to your dreams.'
-
 ```
