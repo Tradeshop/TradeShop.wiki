@@ -20,8 +20,8 @@ You may contact the author for any reason [on SpigotMC](https://www.spigotmc.org
   * [Illegal Items](Illegal-Items)
   * [Multiply Trade](Multiply-Trade)
 * Vault (Outdated/Removed Features)
-  * [Potions](Potions)
-  * [Custom Items](Custom-Items)
+  * [Potions](Potions-Pre-2.0)
+  * [Custom Items](Custom-Items-Pre-2.0)
 * References
   * [Commands](Commands-Pre-2.0)
   * [Permissions](Permissions-Pre-2.0)
