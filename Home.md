@@ -18,7 +18,7 @@ Please post reviews on the [SpigotMC resource page](https://www.spigotmc.org/res
 
 
 # Commands & Permissions
-A full list of commands can be found [here](https://github.com/ShanerX/TradeShop/wiki/Commands), while you will find the permission's list [here](https://github.com/ShanerX/TradeShop/wiki/Permissions).
+A full list of commands can be found [here](https://github.com/ShanerX/TradeShop/wiki/Commands-Pre-2.0), while you will find the permission's list [here](https://github.com/ShanerX/TradeShop/wiki/Permissions-Pre-2.0).
 
 ```
 For the sake of updating the plugin, support for versions before Minecraft 1.13.x has been removed and will not be added again. If you are running a server with outdated software you will have to stick to older plugin versions which may have bugs we have already patched.
