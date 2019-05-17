@@ -23,8 +23,8 @@ You may contact the author for any reason [on SpigotMC](https://www.spigotmc.org
   * [Potions](Potions)
   * [Custom Items](Custom-Items)
 * References
-  * [Commands](Commands)
-  * [Permissions](Permissions)
+  * [Commands](Commands-Pre-2.0)
+  * [Permissions](Permissions-Pre-2.0)
 * Guides
   * [Configuration Help](Configuration-Help)
   * [TradeShop Setup](TradeShop-Setup)
