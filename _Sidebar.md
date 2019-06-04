@@ -15,7 +15,7 @@ You may contact the author for any reason [on SpigotMC](https://www.spigotmc.org
   * [1.8 Release notes](1.8-Release-notes)
   * [2.0 Release notes](2.0-Release-notes)
 * Features
-  * [Multi-access](Multi-access)
+  * [Shop Users](Shop-Users)
   * [Sign Types](Sign-Types)
   * [Illegal Items](Illegal-Items)
   * [Multiply Trade](Multiply-Trade)
