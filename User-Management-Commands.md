@@ -1,5 +1,3 @@
-# User Management Commands
-
 `[variable]` = Optional, is not needed for command to run. All optional variables before it are required
 
 `<variable>` = Required, must be present for command to run
