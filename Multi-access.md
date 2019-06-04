@@ -10,8 +10,8 @@ For versions 1.6.x-1.8.x please view the old version of Multi-access [here](http
 
 ## More information
 See the
-* [2.0 Release notes](https://github.com/SparklingComet/TradeShop/wiki/2.0-Release-notes) for more information about the update
-* [Command Reference](https://github.com/SparklingComet/TradeShop/wiki/Commands) for more information on how to manage your shop's collaborators.
+* [2.0 Release notes](2.0-Release-notes) for more information about the update
+* [Command Reference](Commands) for more information on how to manage your shop's collaborators.
 
 ## Conflicts
 * Plugins that modify the chest inventory's title may cause conflicts. If you see errors and think it may be because of this, submit an issue ticket [here](https://github.com/SparklingComet/TradeShop/issues).
