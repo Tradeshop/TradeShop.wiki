@@ -11,24 +11,24 @@
 
 ### Add Manager
 
-This command allows the player to add [managers](shopUsers) to a shop that they are an owner of.
+This command allows the player to add [managers][shopUsers] to a shop that they are an owner of.
 
 ### Add Member
 
-This command allows the player to add [members](shopUsers) to a shop that they are an owner or manager of.
+This command allows the player to add [members][shopUsers] to a shop that they are an owner or manager of.
 
 ### Remove User
 
-This command allows the player remove [users](shopUsers) of a shop with a lower rank then them.
+This command allows the player remove [users][shopUsers] of a shop with a lower rank then them.
 
 ### Who
 
-This command allows the player to view all [users](shopUsers) of a shop.
+This command allows the player to view all [users][shopUsers] of a shop.
 
 # More Information
 
 See
 
-* [Shop Users](shopUsers) for more information about shop users and what each level can do. 
+* [Shop Users][shopUsers] for more information about shop users and what each level can do. 
 
 [shopUsers]: Shop-Users
