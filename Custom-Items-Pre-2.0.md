@@ -1,4 +1,4 @@
-This is being moved out of the main plugin as of the [2.0.0 update](2.0-Release-notes). It will be support as an add-on plugin from version 2.0.0 onward.
+This is being moved out of the main plugin as of the [2.0.0 update](2.0-Release-notes). It will be support as an add-on plugin from version 2.2.0 onward.
 
 
 Custom Items (Introduced in [update 1.7.0](1.7-Release-notes))allows server owners to create custom items that can be used in trades
