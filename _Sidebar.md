@@ -23,7 +23,7 @@ You may contact the author for any reason [on SpigotMC](https://www.spigotmc.org
   * [Potions](Potions-Pre-2.0)
   * [Custom Items](Custom-Items-Pre-2.0)
 * References
-  * [Commands](Commands-Pre-2.0)
+  * [Commands](Commands)
   * [Permissions](Permissions-Pre-2.0)
 * Guides
   * [Configuration Help](Configuration-Help)
