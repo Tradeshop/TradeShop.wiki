@@ -16,4 +16,4 @@ Please post reviews on the [SpigotMC resource page](https://www.spigotmc.org/res
 
 
 # Commands & Permissions
-A full list of commands can be found [here](Commands), while you will find the permission's list [here](Permissions).
+A full list of commands can be found [here](Commands), while you will find the permission's list [here](Permissions-Pre-2.0).
