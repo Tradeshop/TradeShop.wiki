@@ -8,12 +8,7 @@ You may contact the author for any reason [on SpigotMC](https://www.spigotmc.org
 
 ## Wiki Index
 * [Home](https://github.com/SparklingComet/TradeShop/wiki)
-* [Releases](https://www.spigotmc.org/resources/tradeshop-new-powerful-trading-solution-w-signs-and-chests.32762/updates)
-  * [1.5 Release notes](1.5-Release-notes)
-  * [1.6 Release notes](1.6-Release-notes)
-  * [1.7 Release notes](1.7-Release-notes)
-  * [1.8 Release notes](1.8-Release-notes)
-  * [2.0 Release notes](2.0-Release-notes)
+* [Releases](Release-Notes)
 * Features
   * [Shop Users](Shop-Users)
   * [Sign Types](Sign-Types)
