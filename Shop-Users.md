@@ -2,7 +2,7 @@ Multi-access (Updated in [update 2.0.0](https://github.com/SparklingComet/TradeS
 * ``Shopper`` - Default access level, aka everyone (normal buyers);
 * ``Member`` - Every shop has its members, aka players the owner trusts and have permissions to open the chests and manage the shops' inventories;
 * ``Manager`` - A step up from the members, these players can access the shops' inventories, change what the shop sells/buys and the quantities, and remove ``Members`` from the shop;
-* ``Owner`` - The owner of the shop, who has permission to break the sign/chest as well as grant/revoke ``Mamber`` and ``Manager`` access to/from other users;
+* ``Owner`` - The owner of the shop, who has permission to break the sign/chest as well as grant/revoke ``Member`` and ``Manager`` access to/from other users;
 * ``Admin`` - Usually server operators or players with the permission [``tradeshop.admin``](https://github.com/SparklingComet/TradeShop/blob/master/src/main/java/org/shanerx/tradeshop/Utils.java#L48).
 
 ## Versions prior to 2.0
