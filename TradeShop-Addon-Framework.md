@@ -1,3 +1,5 @@
+[![](https://jitpack.io/v/Tradeshop/TradeShop.svg)](https://jitpack.io/#Tradeshop/TradeShop)
+
 The TradeShop Addon Framework (TSAF) makes it possible to hook into the TradeShop plugin, and develop extra features, commands and shop types, and powers all of our [official addons](https://tradeshop.github.io/addons.html).
 
 To use it, you simply add it to your project using Maven ([how-to](https://tradeshop.github.io/tsaf.html)), and consult the [api docs](https://tradeshop.github.io/docs/) for the full documentation.
