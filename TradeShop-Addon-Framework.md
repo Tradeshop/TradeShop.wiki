@@ -15,3 +15,5 @@ public void onTrade(SuccessfulTradeEvent e) {
                     "tradeshop.admin");
 }
 ```
+
+Since the class `SuccessfulTradeEvent` represents a custom Bukkit event, you have to register the class containing the above listeners just like any normal event listener.
