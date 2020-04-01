@@ -2,12 +2,13 @@ The TradeShop Addon Framework (TSAF) makes it possible to hook into the TradeSho
 
 To use it, you simply add it to your project using Maven ([how-to](https://tradeshop.github.io/tsaf.html)), and consult the [api docs](https://tradeshop.github.io/docs/) for the full documentation.
 
-Here is a small example on how to use it:
+Here is a small example on how to use it to create a little utility that tells administrators when somebody uses a shop to trade some items:
 
 ```java
 
 @EventHandler
 public void onTrade(SuccessfulTradeEvent e) {
-    Bukkit.broadcast(ChatColor.translateAlternateColorCodes('&', String.format("&c%s %6just traded")), "tradeshop.admin");
+    Bukkit.broadcast(ChatColor.translateAlternateColorCodes('&',
+                        String.format("&c%s %6just traded")), "tradeshop.admin");
 }
 ```
