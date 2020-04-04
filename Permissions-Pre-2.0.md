@@ -31,5 +31,5 @@
 
 ## More Information
 For more information use these links:
-* [Commands](Commands) or [Commands Pre 2.0](Commands-Pre-2.0)
+* [Commands Pre 2.0](Commands-Pre-2.0)
 * [Sign Types](Sign-Types)

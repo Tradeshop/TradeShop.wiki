@@ -9,19 +9,24 @@ You may contact the author for any reason [on SpigotMC](https://www.spigotmc.org
 ## Wiki Index
 * [Home](https://github.com/SparklingComet/TradeShop/wiki)
 * [Releases](Release-Notes)
+
 * Features
   * [Shop Users](Shop-Users)
   * [Sign Types](Sign-Types)
   * [Illegal Items](Illegal-Items)
   * [Multiply Trade](Multiply-Trade)
-* Vault (Outdated/Removed Features)
-  * [Potions](Potions-Pre-2.0)
-  * [Custom Items](Custom-Items-Pre-2.0)
+  
 * References
   * [Commands](Commands)
-  * [Permissions](Permissions-Pre-2.0)
+  * [Permissions](Permissions)
+  
 * Guides
   * [Configuration Help](Configuration-Help)
   * [TradeShop Setup](TradeShop-Setup)
+  
 * [Contributing](https://github.com/SparklingComet/TradeShop/blob/master/.github/CONTRIBUTING.md)
   * [Issue & Pull-Request labels](https://github.com/SparklingComet/TradeShop/wiki/Issue-&-Pull-Request-labels)
+  
+* Vault (Outdated/Removed Features)
+  * [Potions](Potions-Pre-2.0)
+  * [Custom Items](Custom-Items-Pre-2.0)

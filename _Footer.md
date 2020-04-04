@@ -1,1 +1,1 @@
-© 2016-2019 [SparklingComet](https://github.com/SparklingComet) & [KillerOfPie](https://github.com/KillerOfPie) | [Apache License v2.0](https://github.com/SparklingComet/TradeShop/blob/master/LICENSE)
+© 2016-2020 [SparklingComet](https://github.com/SparklingComet) & [KillerOfPie](https://github.com/KillerOfPie) | [Apache License v2.0](https://github.com/SparklingComet/TradeShop/blob/master/LICENSE)
