@@ -4,7 +4,7 @@
 - You may also clone the whole wiki to your computer with the command ``git clone https://github.com/SparklingComet/TradeShop.wiki.git``.
 
 ## Contact
-You may contact the author for any reason [on Discord](https://discord.gg/qzdSUnw) or [on GitHub](https://github.com/SparklingComet/TradeShop/issues/new).
+You may contact the developers for any reason [on Discord](https://discord.gg/qzdSUnw) or [on GitHub](https://github.com/SparklingComet/TradeShop/issues/new).
 
 ## Wiki Index
 * [Home](https://github.com/SparklingComet/TradeShop/wiki)
