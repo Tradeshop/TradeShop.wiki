@@ -9,6 +9,7 @@ You may contact the author for any reason [on SpigotMC](https://www.spigotmc.org
 ## Wiki Index
 * [Home](https://github.com/SparklingComet/TradeShop/wiki)
 * [Releases](Release-Notes)
+  * [Version Info](https://github.com/Tradeshop/TradeShop/wiki/Version-Support)
 
 * Features
   * [Shop Users](Shop-Users)
