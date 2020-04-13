@@ -31,3 +31,6 @@ You may contact the developers for any reason [on Discord](https://discord.gg/qz
 * Vault (Outdated/Removed Features)
   * [Potions](Potions-Pre-2.0)
   * [Custom Items](Custom-Items-Pre-2.0)
+
+## License
+The entire project is licensed under the [Apache License v2.0](https://github.com/Tradeshop/TradeShop/blob/master/LICENSE).
