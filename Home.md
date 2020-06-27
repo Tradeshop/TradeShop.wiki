@@ -20,3 +20,5 @@ This plugin manages how players trade one item for another. The concept behind i
 * A full list of commands can be found [here](Commands), while you will find the permission's list [here](Permissions-Pre-2.0).
 
 * A test-CI for code validation is kindly provided by Jitpack: [link](https://jitci.com/gh/Tradeshop/TradeShop)
+
+* If you need help, join our official [Discord](https://discord.gg/qzdSUnw).
