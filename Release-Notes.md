@@ -6,6 +6,7 @@ This page contains an index of all wiki articles detailing the changes of new re
 
 * [2.2.0 Release notes](2.2.0-Release-notes)
 * [2.2.1 Release notes](2.2.1-Release-notes)
+* [2.2.2 Release notes](2.2.2-Release-notes)
 
 ### 2.1
 
