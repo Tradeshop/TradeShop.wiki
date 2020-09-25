@@ -1,8 +1,12 @@
 ## Version list
 
-### Minecraft versions 1.13.x and after
+### Minecraft versions  1.15.x through 1.16.x
 
-<pre>  For Minecraft version 1.13.x and later use the latest version of TradeShop</pre>
+<pre>  For Minecraft version 1.15.x through 1.16.x use TradeShop version 2.2.2</pre>
+
+### Minecraft versions 1.13.x through 1.14.x
+
+<pre>  For Minecraft version 1.13.x through 1.14.x use TradeShop version 2.0-2.2.1</pre>
 
 ### Minecraft versions before 1.9.x through 1.12.x
 
