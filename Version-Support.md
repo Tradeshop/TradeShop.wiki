@@ -2,7 +2,7 @@
 
 ### Minecraft versions  1.15.x through 1.16.x
 
-<pre>  For Minecraft version 1.15.x through 1.16.x use TradeShop version 2.2.2</pre>
+<pre>  For Minecraft version 1.15.x through 1.16.x use TradeShop version 2.2.2-latest</pre>
 
 ### Minecraft versions 1.13.x through 1.14.x
 
