@@ -1,11 +1,3 @@
-## Downloads
-- You may download the latest version [here](https://www.spigotmc.org/resources/32762/).
-- You may clone the source with the command `git clone https://github.com/SparklingComet/TradeShop.git`
-- You may also clone the whole wiki to your computer with the command ``git clone https://github.com/SparklingComet/TradeShop.wiki.git``.
-
-## Contact
-You may contact the developers for any reason [on Discord](https://discord.gg/qzdSUnw) or [on GitHub](https://github.com/SparklingComet/TradeShop/issues/new).
-
 ## Wiki Index
 * [Home](https://github.com/SparklingComet/TradeShop/wiki)
 * [Releases](Release-Notes)
@@ -31,6 +23,14 @@ You may contact the developers for any reason [on Discord](https://discord.gg/qz
 * Vault (Outdated/Removed Features)
   * [Potions](Potions-Pre-2.0)
   * [Custom Items](Custom-Items-Pre-2.0)
+
+## Downloads
+- You may download the latest version [here](https://www.spigotmc.org/resources/32762/).
+- You may clone the source with the command `git clone https://github.com/SparklingComet/TradeShop.git`
+- You may also clone the whole wiki to your computer with the command ``git clone https://github.com/SparklingComet/TradeShop.wiki.git``.
+
+## Contact
+You may contact the developers for any reason [on Discord](https://discord.gg/qzdSUnw) or [on GitHub](https://github.com/SparklingComet/TradeShop/issues/new).
 
 ## License
 The entire project is licensed under the [Apache License v2.0](https://github.com/Tradeshop/TradeShop/blob/master/LICENSE).
