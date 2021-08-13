@@ -40,8 +40,8 @@ Here is a small example on how to use it to create a little utility that tells a
 public void onTrade(SuccessfulTradeEvent e) {
     Location loc = e.getClickedBlock().getLocation();
     Bukkit.broadcast(ChatColor.translateAlternateColorCodes('&',
-                        String.format("&c%s %6just traded items from %s's shop at %d %d %d",
-                                       e.getPlayer(), e.getShop().getOwner().getName(), loc.getX(), loc.getY(), loc.getZ())),
+                        String.format("&c%s &6just traded items from &c%s&6's shop at &7%d %d %d&6",
+                                       e.getPlayer().getName(), e.getShop().getOwner().getName(), loc.getX(), loc.getY(), loc.getZ())),
                     "tradeshop.admin");
 }
 ```
