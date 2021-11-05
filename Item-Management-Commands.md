@@ -4,15 +4,15 @@
 
 | Command                                                   | Aliases          | Usage                                         | Versions        | Permission   |
 |-----------------------------------------------------------|------------------|-----------------------------------------------|-----------------|--------------|
-| [Add Cost](Item-Management-Commands#Add-Cost)             | N/A              | /TradeShop addCost `[amount]` `[material]`    | [2.0.0][2.0.0]+ | [N/A][Perm]  |
-| [Add Product](Item-Management-Commands#Add-Product)       | N/A              | /TradeShop addProduct `[amount]` `[material]` | [2.0.0][2.0.0]+ | [N/A][Perm]  |
-| [List Cost](Item-Management-Commands#List-Cost)           | N/A              | /TradeShop listCost                           | [2.1.0][2.1.0]+ | [N/A][Perm]  |
-| [List Product](Item-Management-Commands#List-Product)     | N/A              | /TradeShop listProduct                        | [2.1.0][2.1.0]+ | [N/A][Perm]  |
-| [Remove Cost](Item-Management-Commands#Remove-Cost)       | delCost          | /TradeShop removeCost `<number>`              | [2.1.0][2.1.0]+ | [N/A][Perm]  |
-| [Remove Product](Item-Management-Commands#Remove-Product) | delProduct       | /TradeShop removeProduct `<number>`           | [2.1.0][2.1.0]+ | [N/A][Perm]  |
-| [Set Cost](Item-Management-Commands#Set-Cost)             | N/A              | /TradeShop setCost `[amount]` `[material]`    | [2.1.0][2.1.0]+ | [N/A][Perm]  |
-| [Set Product](Item-Management-Commands#Set-Product)       | N/A              | /TradeShop setProduct `[amount]` `[material]` | [2.1.0][2.1.0]+ | [N/A][Perm]  |
-| [What](Item-Management-Commands#What)                     | peek, shop, view | /TradeShop what                               | [2.0.0][2.0.0]+ | [Info][Perm] |
+| [Add Cost](Item-Management-Commands#Add-Cost)             | N/A              | /TradeShop addCost `[amount]` `[material]`    | [2.0.0+][2.0.0] | [N/A][Perm]  |
+| [Add Product](Item-Management-Commands#Add-Product)       | N/A              | /TradeShop addProduct `[amount]` `[material]` | [2.0.0+][2.0.0] | [N/A][Perm]  |
+| [List Cost](Item-Management-Commands#List-Cost)           | N/A              | /TradeShop listCost                           | [2.1.0+][2.1.0] | [N/A][Perm]  |
+| [List Product](Item-Management-Commands#List-Product)     | N/A              | /TradeShop listProduct                        | [2.1.0+][2.1.0] | [N/A][Perm]  |
+| [Remove Cost](Item-Management-Commands#Remove-Cost)       | delCost          | /TradeShop removeCost `<number>`              | [2.1.0+][2.1.0] | [N/A][Perm]  |
+| [Remove Product](Item-Management-Commands#Remove-Product) | delProduct       | /TradeShop removeProduct `<number>`           | [2.1.0+][2.1.0] | [N/A][Perm]  |
+| [Set Cost](Item-Management-Commands#Set-Cost)             | N/A              | /TradeShop setCost `[amount]` `[material]`    | [2.1.0+][2.1.0] | [N/A][Perm]  |
+| [Set Product](Item-Management-Commands#Set-Product)       | N/A              | /TradeShop setProduct `[amount]` `[material]` | [2.1.0+][2.1.0] | [N/A][Perm]  |
+
 
 
 ### Add Cost
@@ -47,9 +47,6 @@ This command allows the player the remove a cost from the shop using the number 
 
 This command allows the player the remove a product from the shop using the number retrieved from the list command
 
-### What
-
-This command shows the player the exact costs and products of a shop in a gui.
 
 # More Information
 
@@ -57,10 +54,9 @@ See
 
 * [Multi Items][multiItems] for more information about shop users and what each level can do. 
 * [Permissions][Perm] for more information about permissions. 
-* [2.0 Release Notes][2.0.0] for more information about the 2.0 release. 
-* [2.1 Release Notes][2.1.0] for more information about the 2.1 release. 
 
 [multiItems]: Multi-Items
 [Perm]: Permissions
 [2.0.0]: 2.0-Release-notes
 [2.1.0]: 2.1-Release-notes
+[2.3.0]: 2.3-Release-notes

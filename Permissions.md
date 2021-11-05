@@ -15,11 +15,12 @@ For more information use these links:
 * [Commands](Commands)
 * [Sign Types](Sign-Types)
 
+
+## Warning
+Major changes were introduced through the TradeShop release [v2.0.0](https://github.com/Tradeshop/TradeShop/wiki/2.0-Release-notes). To view the permissions as they used to be before that release, see [this page](https://github.com/Tradeshop/TradeShop/wiki/Permissions-Pre-2.0).
+
+
 [2.0.0]: 2.0-Release-notes
 [2.1.0]: 2.1-Release-notes
 [2.2.0]: 2.2-Release-notes
 [2.3.0]: 2.3-Release-notes
-
-
-## Warning
-Major changes were introduced through the TradeShop release [v2.0.0](https://github.com/Tradeshop/TradeShop/wiki/2.0-Release-notes). To view the permissions as they used to be before that release, see [this page](https://github.com/Tradeshop/TradeShop/wiki/Permissions-Pre-2.0).
