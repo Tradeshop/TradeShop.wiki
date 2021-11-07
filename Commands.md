@@ -42,18 +42,18 @@ The plugins commands have been separated into 4 sections, you can click on the s
 | [What](Info-Player-Commands#What)                   | peek, shop, view    | /TradeShop what                   | [2.0.0+][2.0.0] | [Info][Perm]  |
 | [Who](Info-Player-Commands#Who)                     | N/A                 | /TradeShop who                    | [2.0.0+][2.0.0] | [Info][Perm]  |
 | [Multi](Info-Player-Commands#Multi)                 | multiply, many      | /TradeShop multi `[amount]`       | [2.1.0+][2.1.0] | [N/A][Perm]   |
-| [Status](Info-Player-Commands#Status)               | stats, s            | /TradeShop status `[Player Name]` | [2.3.0+][2.3.0] | [Info][Perm]  |
+| [Status](Info-Player-Commands#Status)               | stats, s            | /TradeShop status `[player]` | [2.3.0+][2.3.0] | [Info][Perm]  |
 | [Toggle Status](Info-Player-Commands#Toggle-Status) | togglemotd, tstatus | /TradeShop togglestatus           | [2.3.0+][2.3.0] | [Info][Perm]  |
 
 ## [Other](Other-Commands)
 
-| Command                                    | Aliases             | Usage                                               | Versions        | Permission             |
-|--------------------------------------------|---------------------|-----------------------------------------------------|-----------------|------------------------|
-| [Bugs](Other-Commands#Bugs)                | bug                 | /TradeShop bugs                                     | [2.0.0+][2.0.0] | [N/A][Perm]            |
-| [Help](Other-Commands#Help)                | ?                   | /TradeShop help `[command]`                         | [2.0.0+][2.0.0] | [Help][Perm]           |
-| [Setup](Other-Commands#Setup)              | start, create, make | /TradeShop setup                                    | [2.0.0+][2.0.0] | [Help][Perm]           |
-| [Player Level](Other-Commands#Player-Level)| pl                  | /TradeShop playerlevel `<Playe Name>` `<New Level>` | [2.3.0+][2.3.0] | [Manage Plugin][Perm]  |
-| [Reload](Other-Commands#Reload)            | N/A                 | /TradeShop reload                                   | [2.0.0+][2.0.0] | [Admin][Perm]          |
+| Command                                    | Aliases             | Usage                                        | Versions        | Permission             |
+|--------------------------------------------|---------------------|----------------------------------------------|-----------------|------------------------|
+| [Bugs](Other-Commands#Bugs)                | bug                 | /TradeShop bugs                              | [2.0.0+][2.0.0] | [N/A][Perm]            |
+| [Help](Other-Commands#Help)                | ?                   | /TradeShop help `[command]`                  | [2.0.0+][2.0.0] | [Help][Perm]           |
+| [Setup](Other-Commands#Setup)              | start, create, make | /TradeShop setup                             | [2.0.0+][2.0.0] | [Help][Perm]           |
+| [Player Level](Other-Commands#Player-Level)| pl                  | /TradeShop playerlevel `<player>` `<level>`  | [2.3.0+][2.3.0] | [Manage Plugin][Perm]  |
+| [Reload](Other-Commands#Reload)            | N/A                 | /TradeShop reload                            | [2.0.0+][2.0.0] | [Admin][Perm]          |
 
 
 ## More Information
