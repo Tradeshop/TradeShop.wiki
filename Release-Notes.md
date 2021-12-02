@@ -2,6 +2,10 @@ This page contains an index of all wiki articles detailing the changes of new re
 
 ## Releases
 
+### 2.4
+
+* [2.4.0 Release notes](2.4.0-Release-notes)
+
 ### 2.3
 
 * [2.3.0 Release notes](2.3.0-Release-notes)
