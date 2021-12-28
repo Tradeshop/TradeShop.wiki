@@ -5,6 +5,7 @@ This page contains an index of all wiki articles detailing the changes of new re
 ### 2.4
 
 * [2.4.0 Release notes](2.4.0-Release-notes)
+* [2.4.1 Release notes](2.4.1-Release-notes)
 
 ### 2.3
 
