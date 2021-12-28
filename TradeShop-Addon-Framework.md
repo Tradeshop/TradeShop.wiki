@@ -28,6 +28,8 @@ To use the TSAF in your project you can handle Maven or Gradle dependencies like
 </dependencies>
 ```
 
+**Note:** `Tag` is a placeholder and should be replaced with the version of TradeShop that you would like to target.
+
 ## Warning
 At this point you are able to access all classes of the TradeShop plugin. However, it is highly recommended that you **do not use any of them**. Instead, setup listeners so that you can catch the plugin's events as they are fired. You can read live javadocs for the classes belonging to the framework [here](https://tradeshop.github.io/docs/). You can also see a very short example on how to use the plugin on the [wiki](https://github.com/Tradeshop/TradeShop/wiki/TradeShop-Addon-Framework).
 
