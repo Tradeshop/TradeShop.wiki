@@ -11,8 +11,8 @@ The plugins commands have been separated into 4 sections, you can click on the s
 |--------------------------------------|----------------|-----------------------------|-----------------|--------------|
 | [Close](Other-Shop-Commands#Close)   | N/A            | /TradeShop close            | [2.0.0+][2.0.0] | [N/A][Perm]  |
 | [Open](Other-Shop-Commands#Open)     | N/A            | /TradeShop open             | [2.0.0+][2.0.0] | [N/A][Perm]  |
-| [Switch](Other-Shop-Commands#Switch) | N/A            | /TradeShop switch           | [2.0.0+][2.0.0] | [Edit][Perm] |
-| [Edit](Other-Shop-Commands#Edit)     | e              | /TradeShop edit             | [2.3.0+][2.0.0] | [Edit][Perm] |
+| [Switch](Other-Shop-Commands#Switch) | N/A            | /TradeShop switch           | [2.0.0+][2.0.0] | [Edit and Create][Perm] |
+| [Edit](Other-Shop-Commands#Edit)     | e              | /TradeShop edit             | [2.3.0+][2.0.0] | [Edit or Admin][Perm] |
 
 ## [Shop user management commands](User-Management-Commands)
 
