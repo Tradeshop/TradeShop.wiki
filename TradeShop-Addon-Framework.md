@@ -37,7 +37,7 @@ Here is a small example on how to use it to create a little utility that tells a
 ```java
 
 @EventHandler
-public void onTrade(SuccessfulTradeEvent e) {
+public void onTrade(PlayerSuccessfulTradeEvent e) {
     Location loc = e.getClickedBlock().getLocation();
     Bukkit.broadcast(ChatColor.translateAlternateColorCodes('&',
                         String.format("&c%s &6just traded items from &c%s&6's shop at &7%d %d %d&6",
@@ -46,8 +46,18 @@ public void onTrade(SuccessfulTradeEvent e) {
 }
 ```
 
-Since the class `SuccessfulTradeEvent` represents a custom Bukkit event, you have to register the class containing the above listeners just like any normal event listener.
+Since the class `PlayerSuccessfulTradeEvent` represents a custom Bukkit event, you have to register the class containing the above listeners just like any normal event listener.
+
+**Note:** The PlayerSuccessfulTradeEvent event class used to be called just `SuccessfulTradeEvent`. Old addons might be affected by the change.
 
 ## Official addons
 
-A curated list of addons officially maintained and supported by the TradeShop Dev Team can be found [here](https://tradeshop.github.io/addons.html).
+A curated list of addons officially maintained and supported by the TradeShop Dev Team can be found below. We recommend taking a look at them in order to familiarize yourself with the TSAF. Contributions, bug reports and feature requests for the addons are very welcome, as are suggestions for new addons. Please reach out to us [on Discord](http://discord.link/TradeShopPlugin) if you would like to talk.
+
+* [TradeShopARM](https://github.com/Tradeshop/tradeshop-ARM) - Introduces support and fixes incompatibility with the AdvancedRegionMarket plugin. This addon was developed on user request and is open sourced (you can use it for free). You can build it from source by cloning the repository (see link) or download it from [GitHub Releases](https://github.com/Tradeshop/tradeshop-ARM/releases).
+
+* [TradeShopLOG](https://github.com/Tradeshop/tradeshop-LOG) - Introduces logging facilities for trade events. This addon was developed on user request and is open sourced (you can use it for free). You can build it from source by cloning the repository (see link) or download it from [GitHub Releases](https://github.com/Tradeshop/tradeshop-LOG/releases).
+
+## Help and support
+
+If you are unsure how to use the TSAF or you think something is not working as it should, please join [our Discord server](http://discord.link/TradeShopPlugin) and reach out to us in the `#addon-framework-support` channel.
