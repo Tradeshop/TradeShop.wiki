@@ -16,6 +16,7 @@
 * Guides
   * [Configuration Help](Configuration-Help)
   * [TradeShop Setup](TradeShop-Setup)
+  * [Addon Framework](TradeShop-Addon-Framework)
   
 * [Contributing](https://github.com/SparklingComet/TradeShop/blob/master/.github/CONTRIBUTING.md)
   * [Issue & Pull-Request labels](https://github.com/SparklingComet/TradeShop/wiki/Issue-&-Pull-Request-labels)
