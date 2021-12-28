@@ -27,6 +27,8 @@ This command allows the player to switch a shop they are looking at between a [T
 
 This command allows the player to open an [edit GUI][EditGUI] for the shop they are looking at. The GUI allows graphical editing of Users, Products, and Costs.
 
+**Note:** As of TradeShop v2.4.0, server administrators can use this command to access and edit another player's Shop setup.
+
 
 # More Information
 
