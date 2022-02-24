@@ -6,7 +6,7 @@ Multi-access (Updated in [update 2.0.0](https://github.com/SparklingComet/TradeS
 * ``Admin`` - Usually server operators or players with the permission [``tradeshop.admin``](https://github.com/SparklingComet/TradeShop/blob/master/src/main/java/org/shanerx/tradeshop/Utils.java#L48).
 
 ## Versions prior to 2.0
-For versions 1.6.x-1.8.x please view the old version of Multi-access [here](https://github.com/SparklingComet/TradeShop/wiki/Multi-access-Pre-2.0).
+For versions 1.6.x-1.8.x please view the old version of Multi-access [here](https://github.com/SparklingComet/TradeShop/wiki/Multi-access-PRE-2.0).
 
 ## More information
 See the

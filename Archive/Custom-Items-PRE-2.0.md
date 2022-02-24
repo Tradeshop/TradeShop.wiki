@@ -10,7 +10,7 @@ If you wanted to receive this item the 3<sup>rd</sup> line of the sign would be 
 
 ## Related Config
 * `allow-custom-illegal-items:` 
-  - Whether or not to allow Custom Items when they use a [Illegal Item](Illegal-Items)
+  - Whether or not to allow Custom Items when they use a [Illegal Item](Illegal-Items-PRE-2.5.0)
 * `customitems.yml` 
   - List of all custom items on the server.
   - It is recommended that you not edit this unless you know what you are doing. <br />
@@ -28,7 +28,7 @@ All commands can be seen on the [Commands Page](Commands)
 ## More information
 * [1.7 Release notes](1.7-Release-notes)
 * [Commands](Commands)
-* [Illegal Items](Illegal-Items)
+* [Illegal Items](Illegal-Items-PRE-2.5.0)
 
 ## Conflicts
 * None

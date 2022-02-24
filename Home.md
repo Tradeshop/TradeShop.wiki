@@ -17,7 +17,7 @@ This plugin manages how players trade one item for another. The concept behind i
 
 * Please post reviews on the [SpigotMC resource page](https://www.spigotmc.org/resources/32762/). Suggestions and bug reports may be sent through a the [GitHub issues tab](https://github.com/SparklingComet/TradeShop/issues).
 
-* A full list of commands can be found [here](Commands), while you will find the permission's list [here](Permissions-Pre-2.0).
+* A full list of commands can be found [here](Commands), while you will find the permission's list [here](Permissions-PRE-2.0).
 
 * A test-CI for code validation is kindly provided by Jitpack: [link](https://jitci.com/gh/Tradeshop/TradeShop)
 

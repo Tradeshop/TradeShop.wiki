@@ -1,14 +1,18 @@
+# Other Shop Commands
+
 `[variable]` = Optional, is not needed for command to run. All optional variables before it are required
 
 `<variable>` = Required, must be present for command to run
 
-| Command                              | Aliases        | Usage                       | Versions        | Permission   |
-|--------------------------------------|----------------|-----------------------------|-----------------|--------------|
-| [Close](Other-Shop-Commands#Close)   | N/A            | /TradeShop close            | [2.0.0+][2.0.0] | [N/A][Perm]  |
-| [Open](Other-Shop-Commands#Open)     | N/A            | /TradeShop open             | [2.0.0+][2.0.0] | [N/A][Perm]  |
-| [Switch](Other-Shop-Commands#Switch) | N/A            | /TradeShop switch           | [2.0.0+][2.0.0] | [Edit][Perm] |
-| [Edit](Other-Shop-Commands#Edit)     | e              | /TradeShop edit             | [2.3.0+][2.0.0] | [Edit][Perm] |
-
+| Command                                       | Aliases            | Usage               | Versions        | Permission              |
+|-----------------------------------------------|--------------------|:--------------------|-----------------|:------------------------|
+| [Close](Other-Shop-Commands#Close)            | N/A                | /TradeShop close    | [2.0.0+][2.0.0] | [N/A][Perm]             |
+| [Open](Other-Shop-Commands#Open)              | N/A                | /TradeShop open     | [2.0.0+][2.0.0] | [N/A][Perm]             |
+| [Switch](Other-Shop-Commands#Switch)          | N/A                | /TradeShop switch   | [2.0.0+][2.0.0] | [Edit and Create][Perm] |
+| [Edit](Other-Shop-Commands#Edit)              | `e`                | /TradeShop edit     | [2.3.0+][2.3.0] | [Edit or Admin][Perm]   |
+| [CreateTrade](Other-Shop-Commands#Create)     | `create`, `cr`     | /TradeShop create   | [2.5.0+][2.5.0] | [Create][Perm]          |
+| [CreateBiTrade](Other-Shop-Commands#CreateBi) | `createbi`, `crbi` | /TradeShop createbi | [2.5.0+][2.5.0] | [Create Bi][Perm]       |
+| [CreateiTrade](Other-Shop-Commands#CreateI)   | `createi`, `cri`   | /TradeShop createi  | [2.5.0+][2.5.0] | [Create Infinite][Perm] |
 
 
 ### Close
@@ -29,6 +33,18 @@ This command allows the player to open an [edit GUI][EditGUI] for the shop they 
 
 **Note:** As of TradeShop v2.4.0, server administrators can use this command to access and edit another player's Shop setup.
 
+### Create
+
+This command allows the player to turn the sign they look at into a [Trade][shopType] Sign
+
+### CreateBi
+
+This command allows the player to turn the sign they look at into a [BiTrade][shopType] Sign
+
+### CreateI
+
+This command allows the player to turn the sign they look at into a [iTrade][shopType] Sign
+
 
 # More Information
 
@@ -42,7 +58,8 @@ See
 [shopType]: Sign-Types
 [shopUsers]: Shop-Users
 [Perm]: Permissions
+[EditGUI]: Edit-GUI
 [2.0.0]: 2.0-Release-notes
 [2.1.0]: 2.1-Release-notes
 [2.3.0]: 2.3-Release-notes
-[EditGUI]: Edit-GUI
+[2.5.0]: Release Notes/2.5.0-Release-notes.md

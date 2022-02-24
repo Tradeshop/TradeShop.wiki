@@ -3,15 +3,15 @@
 * [Releases](Release-Notes)
   * [Version Info](https://github.com/Tradeshop/TradeShop/wiki/Version-Support)
 
-* Features
-  * [Shop Users](Shop-Users)
-  * [Sign Types](Sign-Types)
-  * [Illegal Items](Illegal-Items)
-  * [Multiply Trade](Multiply-Trade)
-  
 * References
   * [Commands](Commands)
   * [Permissions](Permissions)
+  * 
+* Features
+  * [Shop Users](Shop-Users)
+  * [Sign Types](Sign-Types)
+  * [Illegal Items](Illegal-Items-PRE-2.5.0)
+  * [Multiply Trade](Multiply-Trade)
   
 * Guides
   * [Configuration Help](Configuration-Help)
@@ -22,7 +22,7 @@
   * [Issue & Pull-Request labels](https://github.com/SparklingComet/TradeShop/wiki/Issue-&-Pull-Request-labels)
   
 * Vault (Outdated/Removed Features)
-  * [Potions](Potions-Pre-2.0)
+  * [Potions](Potions-PRE-2.0)
   * [Custom Items](Custom-Items-Pre-2.0)
 
 ## Downloads
