@@ -68,8 +68,8 @@ For more information use these links:
 
 
 [Perm]: Permissions.md
-[2.0.0]: ../Release%20Notes/2.0-Release-Notes.md
+[2.0.0]: ../Release%20Notes/2.0-Release-notes.md
 [2.1.0]: ../Release%20Notes/2.1.0-Release-notes.md
-[2.3.0]: ../Release%20Notes/2.3.0-Release-Notes.md
+[2.3.0]: ../Release%20Notes/2.3.0-Release-notes.md
 [2.4.0]: ../Release%20Notes/2.4.0-Release-notes.md
 [2.5.0]: ../Release%20Notes/2.5.0-Release-notes.md

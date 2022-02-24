@@ -1,8 +1,8 @@
 ## Version list
 
-### Minecraft versions 1.17.x
+### Minecraft versions 1.17.x, 1.18.x, and up
 
-<pre>  For Minecraft version 1.17.x use TradeShop version 2.3.0-latest</pre>
+<pre>  For Minecraft version 1.17.x, 1.18.x, and up use TradeShop version 2.5.0-latest</pre>
 
 ### Minecraft versions  1.15.x through 1.16.x
 

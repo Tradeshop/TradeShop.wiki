@@ -1,6 +1,6 @@
 ## Wiki Index
 * [Home](https://github.com/SparklingComet/TradeShop/wiki)
-* [Releases](Release Notes/Release-Notes.md)
+* [Releases](ReleaseFiles/Release-Notes.md)
   * [Version Info](https://github.com/Tradeshop/TradeShop/wiki/Version-Support)
 
 * References
