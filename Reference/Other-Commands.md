@@ -49,7 +49,7 @@ See
 
 * [Permissions][Perm] for more information about permissions. 
 
-[Perm]: Permissions
+[Perm]: Permissions.md
 [2.0.0]: 2.0-Release-notes
 [2.1.0]: 2.1-Release-notes
 [2.3.0]: 2.3-Release-notes

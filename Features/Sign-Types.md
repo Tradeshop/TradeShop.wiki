@@ -47,7 +47,7 @@ This is the *shop* TradeSign:
 * The final line of the sign should be left blank and will be changed to the shops status
 
 ### Permission
-* All permissions may be found on the [Permissions](Permissions) page.
+* All permissions may be found on the [Permissions](../Reference/Permissions.md) page.
 
 ### Screenshots
 *Coming soon.*
@@ -84,7 +84,7 @@ This is the *bi-directional* TradeSign:
 * The final line of the sign should be left blank and will be changed to the shops status
 
 ### Permission
-* All permissions may be found on the [Permissions](Permissions) page.
+* All permissions may be found on the [Permissions](../Reference/Permissions.md) page.
 
 ### Screenshots
 *Coming soon.*

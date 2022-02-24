@@ -25,4 +25,4 @@ Major changes were introduced through the TradeShop release [v2.0.0](https://git
 [2.1.0]: 2.1-Release-notes
 [2.2.0]: 2.2-Release-notes
 [2.3.0]: 2.3-Release-notes
-[2.5.0]: Release Notes/2.5.0-Release-notes.md
+[2.5.0]: ../Release%20Notes/2.5.0-Release-notes.md

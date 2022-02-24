@@ -4,9 +4,9 @@
 
 | Command                                             | Aliases                     | Usage                            | Versions        | Permission   |
 |-----------------------------------------------------|-----------------------------|----------------------------------|-----------------|--------------|
-| [Add Manager](User-Management-Commands#Add-Manager) | N/A                         | /TradeShop addManager `<player>` | [2.0.0+][2.0.0] | [N/A][Perm]  |
-| [Add Member](User-Management-Commands#Add-Member)   | N/A                         | /TradeShop addMember `<player>`  | [2.0.0+][2.0.0] | [N/A][Perm]  |
-| [Remove User](User-Management-Commands#Remove-User) | removeManager, removeMember | /TradeShop removeUser `<player>` | [2.0.0+][2.0.0] | [N/A][Perm]  |
+| [Add Manager](User-Management-Commands.md#Add-Manager) | N/A                         | /TradeShop addManager `<player>` | [2.0.0+][2.0.0] | [N/A][Perm]  |
+| [Add Member](User-Management-Commands.md#Add-Member)   | N/A                         | /TradeShop addMember `<player>`  | [2.0.0+][2.0.0] | [N/A][Perm]  |
+| [Remove User](User-Management-Commands.md#Remove-User) | removeManager, removeMember | /TradeShop removeUser `<player>` | [2.0.0+][2.0.0] | [N/A][Perm]  |
 
 
 

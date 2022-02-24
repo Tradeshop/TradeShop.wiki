@@ -1,12 +1,12 @@
 ## Wiki Index
 * [Home](https://github.com/SparklingComet/TradeShop/wiki)
-* [Releases](Release-Notes)
+* [Releases](Release Notes/Release-Notes.md)
   * [Version Info](https://github.com/Tradeshop/TradeShop/wiki/Version-Support)
 
 * References
   * [Commands](Commands)
   * [Permissions](Permissions)
-  * 
+  
 * Features
   * [Shop Users](Shop-Users)
   * [Sign Types](Sign-Types)
@@ -20,10 +20,6 @@
   
 * [Contributing](https://github.com/SparklingComet/TradeShop/blob/master/.github/CONTRIBUTING.md)
   * [Issue & Pull-Request labels](https://github.com/SparklingComet/TradeShop/wiki/Issue-&-Pull-Request-labels)
-  
-* Vault (Outdated/Removed Features)
-  * [Potions](Potions-PRE-2.0)
-  * [Custom Items](Custom-Items-Pre-2.0)
 
 ## Downloads
 - You may download the latest version [here](https://www.spigotmc.org/resources/32762/).
