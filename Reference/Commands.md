@@ -27,8 +27,8 @@ The plugins commands have been separated into 4 sections, you can click on the s
 
 ## [Shop item management commands](Item-Management-Commands.md)
 
-| Command                                                   | Aliases         | Usage                                         | Versions        | Permission   |
-|-----------------------------------------------------------|-----------------|-----------------------------------------------|-----------------|--------------|
+| Command                                                      | Aliases         | Usage                                         | Versions        | Permission   |
+|--------------------------------------------------------------|-----------------|-----------------------------------------------|-----------------|--------------|
 | [Add Cost](Item-Management-Commands.md#Add-Cost)             | N/A             | /TradeShop addCost `[amount]` `[material]`    | [2.0.0+][2.0.0] | [N/A][Perm]  |
 | [Add Product](Item-Management-Commands.md#Add-Product)       | N/A             | /TradeShop addProduct `[amount]` `[material]` | [2.0.0+][2.0.0] | [N/A][Perm]  |
 | [List Cost](Item-Management-Commands.md#List-Cost)           | N/A             | /TradeShop listCost                           | [2.1.0+][2.1.0] | [N/A][Perm]  |
@@ -40,8 +40,8 @@ The plugins commands have been separated into 4 sections, you can click on the s
 
 ## [Shop info/Player commands](Info-Player-Commands.md)
 
-| Command                                             | Aliases                 | Usage                          | Versions        | Permission    |
-|-----------------------------------------------------|-------------------------|--------------------------------|-----------------|---------------|
+| Command                                                | Aliases                 | Usage                          | Versions        | Permission    |
+|--------------------------------------------------------|-------------------------|--------------------------------|-----------------|---------------|
 | [What](Info-Player-Commands.md#What)                   | `peek`, `shop`, `view`  | /TradeShop what                | [2.0.0+][2.0.0] | [Info][Perm]  |
 | [Who](Info-Player-Commands.md#Who)                     | N/A                     | /TradeShop who                 | [2.0.0+][2.0.0] | [Info][Perm]  |
 | [Multi](Info-Player-Commands.md#Multi)                 | `multiply`, `many`      | /TradeShop multi `[amount]`    | [2.1.0+][2.1.0] | [N/A][Perm]   |
@@ -50,8 +50,8 @@ The plugins commands have been separated into 4 sections, you can click on the s
 
 ## [Other](Other-Commands.md)
 
-| Command                                     | Aliases                   | Usage                                       | Versions        | Permission            |
-|---------------------------------------------|---------------------------|---------------------------------------------|-----------------|-----------------------|
+| Command                                        | Aliases                   | Usage                                       | Versions        | Permission            |
+|------------------------------------------------|---------------------------|---------------------------------------------|-----------------|-----------------------|
 | [Bugs](Other-Commands.md#Bugs)                 | `bug`                     | /TradeShop bugs                             | [2.0.0+][2.0.0] | [N/A][Perm]           |
 | [Help](Other-Commands.md#Help)                 | `?`                       | /TradeShop help `[command]`                 | [2.0.0+][2.0.0] | [Help][Perm]          |
 | [Setup](Other-Commands.md#Setup)               | `start`, `create`, `make` | /TradeShop setup                            | [2.0.0+][2.0.0] | [Help][Perm]          |
@@ -67,9 +67,9 @@ For more information use these links:
 * [Sign Types](Sign-Types)
 
 
-[Perm]: Permissions.md
-[2.0.0]: ../Release%20Notes/2.0-Release-notes.md
-[2.1.0]: ../Release%20Notes/2.1.0-Release-notes.md
-[2.3.0]: ../Release%20Notes/2.3.0-Release-notes.md
-[2.4.0]: ../Release%20Notes/2.4.0-Release-notes.md
-[2.5.0]: ../Release%20Notes/2.5.0-Release-notes.md
+[Perm]: Permissions
+[2.0.0]: 2.0-Release-notes
+[2.1.0]: 2.1.0-Release-notes
+[2.3.0]: 2.3.0-Release-notes
+[2.4.0]: 2.4.0-Release-notes
+[2.5.0]: 2.5.0-Release-notes

@@ -8,7 +8,7 @@ This plugin manages how players trade one item for another. The concept behind i
 
 #### Author: Lori00 / KillerOfPie
 #### Name: TradeShop
-#### Version: 1.8.0
+#### Version: 2.5.0
 #### Tested MC versions: For version compatibility please check [Version Support](Version-Support)
 
 ## Links
