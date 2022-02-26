@@ -15,7 +15,7 @@ This is the *normal* TradeSign:
 * The final line of the sign should be left blank and will be changed to the shops status
 
 ### Permission
-* All permissions may be found on the [Permissions](Permissions) page.
+* All permissions may be found on the [Permissions][Perm] page.
 
 ### Screenshots
 *Coming soon.*
@@ -47,7 +47,7 @@ This is the *shop* TradeSign:
 * The final line of the sign should be left blank and will be changed to the shops status
 
 ### Permission
-* All permissions may be found on the [Permissions](../Reference/Permissions.md) page.
+* All permissions may be found on the [Permissions][Perm] page.
 
 ### Screenshots
 *Coming soon.*
@@ -84,7 +84,7 @@ This is the *bi-directional* TradeSign:
 * The final line of the sign should be left blank and will be changed to the shops status
 
 ### Permission
-* All permissions may be found on the [Permissions](../Reference/Permissions.md) page.
+* All permissions may be found on the [Permissions][Perm] page.
 
 ### Screenshots
 *Coming soon.*
@@ -98,3 +98,5 @@ This is the *bi-directional* TradeSign:
   - Change to true to allow the sign to be destroyed by explosions
 
 </details>
+
+[Perm]: Permissions

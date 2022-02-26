@@ -32,6 +32,6 @@ See
 
 [shopUsers]: Shop-Users
 [Perm]: Permissions
-[2.0.0]: 2.0-Release-notes
-[2.1.0]: 2.1-Release-notes
-[2.3.0]: 2.3-Release-notes
+[2.0.0]: 2.0.0-Release-notes
+[2.1.0]: 2.1.0-Release-notes
+[2.3.0]: 2.3.0-Release-notes

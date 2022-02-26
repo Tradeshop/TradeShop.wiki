@@ -1,4 +1,4 @@
-Potions(Introduced in [update 1.7.0](https://github.com/SparklingComet/TradeShop/wiki/1.7-Release-notes)) can now be directly specified on a trade sign just like [Custom Items](https://github.com/SparklingComet/TradeShop/wiki/Custom-Items-Pre-2.0)
+Potions(Introduced in [update 1.7.0][1.7.0]) can now be directly specified on a trade sign just like [Custom Items][Custom Items]
 
 ## How to Use
 The easiest way to get the name for a potion will be to use the `/ts item` command while holding the potion.
@@ -63,9 +63,13 @@ Then just add them all together, here are some examples. <BR />
 </table>
 
 ## More information
-* [1.7 Release notes](https://github.com/SparklingComet/TradeShop/wiki/1.7-Release-notes)
-* [Custom Items](https://github.com/SparklingComet/TradeShop/wiki/Custom-Items-Pre-2.0)
-* [Commands](https://github.com/SparklingComet/TradeShop/wiki/Commands)
+* [1.7 Release notes][1.7.0]
+* [Custom Items][Custom Items]
+* [Commands][Commands]
 
 ## Conflicts
 * None
+
+[1.7.0]: 1.7.0-Release-notes
+[Custom Items]: Custom-Items-Pre-2.0
+[Commands]: Commands

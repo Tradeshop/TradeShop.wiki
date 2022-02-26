@@ -68,7 +68,7 @@ For more information use these links:
 
 
 [Perm]: Permissions
-[2.0.0]: 2.0-Release-notes
+[2.0.0]: 2.0.0-Release-notes
 [2.1.0]: 2.1.0-Release-notes
 [2.3.0]: 2.3.0-Release-notes
 [2.4.0]: 2.4.0-Release-notes

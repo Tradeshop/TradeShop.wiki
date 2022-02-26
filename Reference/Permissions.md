@@ -21,8 +21,8 @@ For more information use these links:
 Major changes were introduced through the TradeShop release [v2.0.0](https://github.com/Tradeshop/TradeShop/wiki/2.0-Release-notes). To view the permissions as they used to be before that release, see [this page](https://github.com/Tradeshop/TradeShop/wiki/Permissions-PRE-2.0).
 
 
-[2.0.0]: 2.0-Release-notes
-[2.1.0]: 2.1-Release-notes
-[2.2.0]: 2.2-Release-notes
-[2.3.0]: 2.3-Release-notes
-[2.5.0]: ../Release%20Notes/2.5.0-Release-notes.md
+[2.0.0]: 2.0.0-Release-notes
+[2.1.0]: 2.1.0-Release-notes
+[2.2.0]: 2.2.0-Release-notes
+[2.3.0]: 2.3.0-Release-notes
+[2.5.0]: 2.5.0-Release-notes

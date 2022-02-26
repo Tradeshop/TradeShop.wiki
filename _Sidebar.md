@@ -18,16 +18,16 @@
   * [TradeShop Setup](TradeShop-Setup)
   * [Addon Framework](TradeShop-Addon-Framework)
   
-* [Contributing](https://github.com/SparklingComet/TradeShop/blob/master/.github/CONTRIBUTING.md)
-  * [Issue & Pull-Request labels](https://github.com/SparklingComet/TradeShop/wiki/Issue-&-Pull-Request-labels)
+* [Contributing](https://github.com/TradeShop/TradeShop/blob/master/.github/CONTRIBUTING.md)
+  * [Issue & Pull-Request labels](https://github.com/TradeShop/TradeShop/wiki/Issue-&-Pull-Request-labels)
 
 ## Downloads
 - You may download the latest version [here](https://www.spigotmc.org/resources/32762/).
-- You may clone the source with the command `git clone https://github.com/SparklingComet/TradeShop.git`
-- You may also clone the whole wiki to your computer with the command ``git clone https://github.com/SparklingComet/TradeShop.wiki.git``.
+- You may clone the source with the command `git clone https://github.com/TradeShop/TradeShop.git`
+- You may also clone the whole wiki to your computer with the command `git clone https://github.com/TradeShop/TradeShop.wiki.git`.
 
 ## Contact
-You may contact the developers for any reason [on Discord](https://discord.gg/qzdSUnw) or [on GitHub](https://github.com/SparklingComet/TradeShop/issues/new).
+You may contact the developers for any reason [on Discord](https://discord.gg/qzdSUnw) or [on GitHub](https://github.com/TradeShop/TradeShop/issues/new).
 
 ## License
 The entire project is licensed under the [Apache License v2.0](https://github.com/Tradeshop/TradeShop/blob/master/LICENSE).

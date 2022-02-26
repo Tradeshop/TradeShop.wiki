@@ -2,7 +2,7 @@
 
 The TradeShop Addon Framework (TSAF) makes it possible to hook into the TradeShop plugin, and develop extra features, commands and shop types, and powers all of our [official addons](https://tradeshop.github.io/addons.html).
 
-To use it, you simply add it to your project using Maven (see below), and consult the [api docs](https://jitpack.io/com/github/Tradeshop/TradeShop/-SNAPSHOT/javadoc/) (formerly [here](https://tradeshop.github.io/docs/)) for the full documentation.
+To use it, you simply add it to your project using Maven (see below), and consult the [api docs](https://jitpack.io/com/github/Tradeshop/TradeShop/master-SNAPSHOT/javadoc/) (formerly [here](https://tradeshop.github.io/docs/)) for the full documentation.
 
 ## Setup
 To use the TSAF in your project you can handle Maven or Gradle dependencies like so:
@@ -37,7 +37,6 @@ At this point you are able to access all classes of the TradeShop plugin. Howeve
 Here is a small example on how to use it to create a little utility that tells administrators when somebody uses a shop to trade some items:
 
 ```java
-
 @EventHandler
 public void onTrade(PlayerSuccessfulTradeEvent e) {
     Location loc = e.getClickedBlock().getLocation();
