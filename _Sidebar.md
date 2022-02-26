@@ -1,7 +1,7 @@
 ## Wiki Index
-* [Home](https://github.com/SparklingComet/TradeShop/wiki)
-* [Releases](ReleaseFiles/Release-Notes.md)
-  * [Version Info](https://github.com/Tradeshop/TradeShop/wiki/Version-Support)
+* [Home](https://github.com/TradeShop/TradeShop/wiki)
+* [Releases](Release-Notes)
+  * [Version Info](Version-Support)
 
 * References
   * [Commands](Commands)
@@ -27,7 +27,7 @@
 - You may also clone the whole wiki to your computer with the command `git clone https://github.com/TradeShop/TradeShop.wiki.git`.
 
 ## Contact
-You may contact the developers for any reason [on Discord](https://discord.gg/qzdSUnw) or [on GitHub](https://github.com/TradeShop/TradeShop/issues/new).
+You may contact the developers for any reason [on Discord](http://discord.link/TradeShopPlugin) or [on GitHub](https://github.com/TradeShop/TradeShop/issues/new).
 
 ## License
 The entire project is licensed under the [Apache License v2.0](https://github.com/Tradeshop/TradeShop/blob/master/LICENSE).
