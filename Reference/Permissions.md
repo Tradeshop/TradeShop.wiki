@@ -1,15 +1,15 @@
 ## Permission List
-| Permission      | Node                        | Internal Level [2.3.0+][2.3.0] | Versions        |
-|-----------------|:----------------------------|--------------------------------|-----------------|
-| Help            | tradeshop.`help`            | `0`                            | [2.0.0+][2.0.0] |
-| Create          | tradeshop.`create`          | `0`                            | [2.0.0+][2.0.0] |
-| Create Infinite | tradeshop.`create.infinite` | `1`                            | [2.0.0+][2.0.0] |
-| Create Bi       | tradeshop.`create.bi`       | `0`                            | [2.0.0+][2.0.0] |
-| Admin           | tradeshop.`admin`           | `1`                            | [2.0.0+][2.0.0] |
-| Edit            | tradeshop.`edit`            | `0`                            | [2.0.0+][2.0.0] |
-| Info            | tradeshop.`info`            | `0`                            | [2.0.0+][2.0.0] |
-| Manage Plugin   | tradeshop.`manage-plugin`   | `2`                            | [2.3.0+][2.3.0] |
-| Prevent Trade   | tradeshop.`prevent-trade`   | `-1`                           | [2.5.0+][2.5.0] |
+| Permission         | Node                        | Internal Level [2.3.0+][2.3.0] | Versions        |
+|--------------------|:----------------------------|--------------------------------|-----------------|
+| Help               | tradeshop.`help`            | `0`                            | [2.0.0+][2.0.0] |
+| Create TradeShop   | tradeshop.`create`          | `0`                            | [2.0.0+][2.0.0] |
+| Create iTradeShop  | tradeshop.`create.infinite` | `1`                            | [2.0.0+][2.0.0] |
+| Create BiTradeShop | tradeshop.`create.bi`       | `0`                            | [2.0.0+][2.0.0] |
+| Admin              | tradeshop.`admin`           | `1`                            | [2.0.0+][2.0.0] |
+| Edit               | tradeshop.`edit`            | `0`                            | [2.0.0+][2.0.0] |
+| Info               | tradeshop.`info`            | `0`                            | [2.0.0+][2.0.0] |
+| Manage Plugin      | tradeshop.`manage-plugin`   | `2`                            | [2.3.0+][2.3.0] |
+| Prevent Trade      | tradeshop.`prevent-trade`   | `-1`                           | [2.5.0+][2.5.0] |
 
 ## More Information
 For more information use these links:
