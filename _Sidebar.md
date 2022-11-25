@@ -1,5 +1,6 @@
 ## Wiki Index
 * [Home](https://github.com/TradeShop/TradeShop/wiki)
+* [FAQ](https://github.com/Tradeshop/TradeShop/wiki/FAQ)
 * [Releases](Release-Notes)
   * [Version Info](Version-Support)
 
