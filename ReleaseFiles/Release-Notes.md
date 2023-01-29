@@ -4,11 +4,12 @@ This page contains an index of all wiki articles detailing the changes of new re
 
 ### 2.6
 
-* [2.6.0](https://github.com/Tradeshop/TradeShop/wiki/2.6.0-Release-notes)
+* [2.6.0 Release notes](2.6.0-Release-notes)
 
 ### 2.5
 
 * [2.5.0 Release notes](2.5.0-Release-notes)
+* [2.5.1 Release notes](2.5.1-Release-notes)
 
 ### 2.4
 
