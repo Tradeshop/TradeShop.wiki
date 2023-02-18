@@ -1,11 +1,8 @@
-## [Trade]
+All permissions may be found on the [Permissions](https://github.com/Tradeshop/TradeShop/wiki/Permissions) page.
 
-<details>
-<summary>Expand for information</summary>
+## Trade
 
-### Description
-This is the *normal* TradeSign:
-* Right clicking this sign will perform a normal Trade with that shop.
+This is the *normal* TradeSign. Right clicking this sign will perform a normal Trade with that shop.
 
 ### Sign Text
 * The first line of the sign is constant, and contains the text ``[Trade]``. The plugin will automatically color this line.
@@ -13,12 +10,6 @@ This is the *normal* TradeSign:
   - The second line being the item that will pass from the chest to the player
   - The third line is the item that will pass from the player to the chest
 * The final line of the sign should be left blank and will be changed to the shops status
-
-### Permission
-* All permissions may be found on the [Permissions][Perm] page.
-
-### Screenshots
-*Coming soon.*
 
 ### Related Config Settings
 * `tradeshop.header:` 
@@ -28,16 +19,10 @@ This is the *normal* TradeSign:
   - Default: false
   - Change to true to allow the sign to be destroyed by explosions
 
-</details>
 
-## [iTrade]
+## iTrade
 
-<details>
-<summary>Expand for information</summary>
-
-### Description
-This is the *shop* TradeSign:
-* Right clicking this sign will perform a normal Trade with an infinite shop.
+This is the *admin shop* TradeSign. Right clicking this sign will perform a normal Trade with an infinite shop.
 
 ### Sign Text
 * The first line of the sign is constant, and contains the text ``[iTrade]``. The plugin will automatically color this line.
@@ -45,12 +30,6 @@ This is the *shop* TradeSign:
   - The second line being the item that will pass from the chest to the player
   - The third one the item used as "currency". 
 * The final line of the sign should be left blank and will be changed to the shops status
-
-### Permission
-* All permissions may be found on the [Permissions][Perm] page.
-
-### Screenshots
-*Coming soon.*
 
 ### Related Config Settings
 * `itradeshop.header:` 
@@ -63,14 +42,9 @@ This is the *shop* TradeSign:
   - Default: Server Shop
   - Change this to what you want the shop to show as its Owner
 
-</details>
 
-## [BiTrade]
+## BiTrade
 
-<details>
-<summary>Expand for information</summary>
-
-### Description
 This is the *bi-directional* TradeSign:
 * Right clicking this sign will perform a normal Trade with that shop.
 * Left clicking will perform an opposite trade with this shop
@@ -83,12 +57,6 @@ This is the *bi-directional* TradeSign:
   - These lines will flip when left clicked
 * The final line of the sign should be left blank and will be changed to the shops status
 
-### Permission
-* All permissions may be found on the [Permissions][Perm] page.
-
-### Screenshots
-*Coming soon.*
-
 ### Related Config Settings
 * `bitradeshop.header:` 
   - Default: Trade
@@ -96,7 +64,3 @@ This is the *bi-directional* TradeSign:
 * `bitradeshop.allow-explode:` 
   - Default: false
   - Change to true to allow the sign to be destroyed by explosions
-
-</details>
-
-[Perm]: Permissions
