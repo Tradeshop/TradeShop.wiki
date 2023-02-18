@@ -10,18 +10,18 @@ Setting up a TradeShop is easy: the only thing you have to do is follow these st
 2) Place the sign.
     - The TradeSign may be placed on the chest, below it or on any of its sides.
 
-3a) Write the data on the sign.
+3) a) Write the data on the sign.
     - The first line shall contain the header (`[Trade]`, `[iTrade]`, `[BiTrade]` by default, can be changed in the config).
     - All other lines should be empty
 
 **alternative to 3) (legacy, not recommended)**
 
-3b) Write the data on the sign.
+3) b) Write the data on the sign.
     - The first line shall contain the header (`[Trade]`, `[iTrade]`, `[BiTrade]` by default, can be changed in the config).
     - The 2nd and 3rd lines shall contain the information on the items being traded.
     - The last line may be left empty.
 
-4) If you went for 3a:
+4) If you went for 3a):
     - Hold the "product" item stack in your hand, run `/ts setproduct`
     - Hold the "cost" item stack in your hand, run `/ts setcost`
     - Optional: Add additional products/costs with `/ts addproduct|addcost`
