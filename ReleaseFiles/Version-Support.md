@@ -1,20 +1,28 @@
 ## Version list
 
-### Minecraft versions 1.17.x, 1.18.x, and up
+### Minecraft versions 1.20.x and above
 
-<pre>  For Minecraft version 1.17.x, 1.18.x, and up use TradeShop version 2.5.0-latest</pre>
+<pre>  For Minecraft versions 1.20.x and above use at least TradeShop version 2.6.1-latest
+  For Paper or Paper derivative servers, Use at least build 51
+  For Spigot or Spigot derivative servers, Sign Edit Protection may not be supported
+</pre>
+
+
+### Minecraft versions 1.17.x through 1.19.x
+
+<pre>  For Minecraft versions 1.17.x through 1.19.x use TradeShop version 2.6.1-latest</pre>
 
 ### Minecraft versions  1.15.x through 1.16.x
 
-<pre>  For Minecraft version 1.15.x through 1.16.x use TradeShop version 2.2.2-latest</pre>
+<pre>  For Minecraft versions 1.15.x through 1.16.x use TradeShop version 2.2.2-latest</pre>
 
 ### Minecraft versions 1.13.x through 1.14.x
 
-<pre>  For Minecraft version 1.13.x through 1.14.x use TradeShop version 2.0-2.2.1</pre>
+<pre>  For Minecraft versions 1.13.x through 1.14.x use TradeShop version 2.2.1</pre>
 
 ### Minecraft versions before 1.9.x through 1.12.x
 
-<pre>  For Minecraft versions 1.9.x through 1.12.x use TradeShop versions 1.6.x through 1.8.x</pre>
+<pre>  For Minecraft versions 1.9.x through 1.12.x use TradeShop version 1.8.0</pre>
 
 ### Minecraft versions before 1.9.x
 

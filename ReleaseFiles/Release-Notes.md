@@ -1,10 +1,12 @@
 This page contains an index of all wiki articles detailing the changes of new releases since TradeShop v1.5.x and up. The content is roughly the same as the quick log on the SpigotMC updates, which can be found [here](https://www.spigotmc.org/resources/tradeshop.32762/updates).
 
 ## Releases
+If you are unsure which version to use for your MC version, please refer to [Version Support.](Version-Support)
 
 ### 2.6
 
 * [2.6.0 Release notes](2.6.0-Release-notes)
+* [2.6.1 Release notes](2.6.1-Release-notes)
 
 ### 2.5
 
