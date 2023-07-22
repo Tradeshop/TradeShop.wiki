@@ -63,19 +63,19 @@ This feature is designed to allow players to find shops that sell and/or purchas
             <td>Players Only</td>
         </tr>
         <tr>
-            <td>Requires Permissions</td>
+            <td>Requires <br/>Permissions</td>
             <td>Yes</td>
         </tr>
         <tr>
-            <td>Permissions needed</td>
+            <td>Permissions <br/>needed</td>
             <td>tradeshop.info.find</td>
         </tr>
         <tr>
-            <td>Command usage</td>
+            <td>Command <br/>usage</td>
             <td>/tradeshop {command} {options} </td>
         </tr>
         <tr>
-            <td><a href="#Listable">Command/Aliases<sup>5</sup></a></td>
+            <td><a href="#Listable">Commands<br/> and <br/> Aliases<sup>5</sup></a></td>
             <td>
                 <ul>
                   <li>Find</li>
@@ -85,7 +85,7 @@ This feature is designed to allow players to find shops that sell and/or purchas
             </td>
         </tr>
         <tr>
-            <td>Command options</td>
+            <td>Command <br/>Options</td>
             <td>
                 <table>
                     <tbody>
@@ -178,7 +178,7 @@ This feature is designed to allow players to find shops that sell and/or purchas
             </td>
         </tr>
         <tr>
-            <td>Config Options</td>
+            <td>Config <br/>Options</td>
             <td>
                 <table>
                     <tbody>
@@ -191,27 +191,27 @@ This feature is designed to allow players to find shops that sell and/or purchas
                         </tr>
                         <tr>
                             <td>max-find-range</td>
-                            <td>global-options: global-find-options</td>
+                            <td>global-options: <br/>  global-find-options</td>
                             <td><a href="#Integer">Integer<sup>6</sup></a></td>
                             <td>256</td>
                             <td>
                                 <ul>
-                                    <li>This sets the maximum value any player can use in a find command.</li>
-                                    <li>Setting this value to 0 will disable the find command.</li>
-                                    <li>Larger values can lead to exponential increase in server lag during find commands.</li>
+                                    <li>This value sets the maximum<br/> value any player can use for<br/> range in a find command.</li>
+                                    <li>Setting this value to 0 will<br/> disable the find command.</li>
+                                    <li>Larger values can lead to<br/> exponential increase in server<br/> lag during find commands.</li>
                                     <li>Minimal testing done above 256.</li>
                                 </ul>
                             </td>
                         </tr>
                         <tr>
                             <td><p id="default-find-range">default-find-range</p></td>
-                            <td>global-options: global-find-options</td>
+                            <td>global-options: <br/>  global-find-options</td>
                             <td><a href="#Integer">Integer<sup>6</sup></a></td>
                             <td>64</td>
                             <td>
                                 <ul>
-                                    <li>This sets the default range of a find command if none is specified</li>
-                                    <li>Larger values can lead to exponential increase in server lag during find commands.</li>
+                                    <li>This sets the default range<br/> of a find command if none is specified</li>
+                                    <li>Larger values can lead to<br/> exponential increase in <br/>server lag during find commands.</li>
                                 </ul>
                             </td>
                         </tr>
@@ -225,44 +225,6 @@ This feature is designed to allow players to find shops that sell and/or purchas
 
 </details>
 
-<br/>
-<br/>
-<br/>
-<br/>
-<br/>
-<br/>
-<br/>
-<br/>
-<br/>
-<br/>
-<br/>
-<br/>
-<br/>
-<br/>
-<br/>
-<br/>
-<br/>
-<br/>
-<br/>
-<br/>
-<br/>
-<br/>
-<br/>
-<br/>
-<br/>
-<br/>
-<br/>
-<br/>
-<br/>
-<br/>
-<br/>
-<br/>
-<br/>
-<br/>
-<br/>
-<br/>
-<br/>
-<br/>
 <br/>
 <br/>
 <br/>
@@ -304,32 +266,3 @@ Other True options: t, tru, yes, y, all
 6. An integer value is a whole number with no seperating characters (, or .)<br/>
 Examples: 1, 5, 1000, 354, 10738
 </p>
-
-
-<br/>
-<br/>
-<br/>
-<br/>
-<br/>
-<br/>
-<br/>
-<br/>
-<br/>
-<br/>
-<br/>
-<br/>
-<br/>
-<br/>
-<br/>
-<br/>
-<br/>
-<br/>
-<br/>
-<br/>
-<br/>
-<br/>
-<br/>
-<br/>
-<br/>
-<br/>
-<br/>
