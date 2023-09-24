@@ -227,20 +227,6 @@ This feature is designed to allow players to find shops that sell and/or purchas
 
 <br/>
 <br/>
-<br/>
-<br/>
-<br/>
-<br/>
-<br/>
-<br/>
-<br/>
-<br/>
-<br/>
-<br/>
-<br/>
-<br/>
-<br/>
-<br/>
 
 <p id="Listable">
 1. Listable options can reference multiple values together. 
