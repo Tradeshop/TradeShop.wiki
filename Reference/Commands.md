@@ -47,7 +47,7 @@ The plugins commands have been separated into 4 sections, you can click on the s
 | [Multi](Info-Player-Commands.md#Multi)                 | `multiply`, `many`      | /TradeShop multi `[amount]`    | [2.1.0+][2.1.0] | [N/A][Perm]   |
 | [Status](Info-Player-Commands.md#Status)               | `stats`, `s`            | /TradeShop status `[player]`   | [2.3.0+][2.3.0] | [Info][Perm]  |
 | [Toggle Status](Info-Player-Commands.md#Toggle-Status) | `togglemotd`, `tstatus` | /TradeShop togglestatus        | [2.3.0+][2.3.0] | [Info][Perm]  |
-| [Find](Find-feature) | `find` | /TradeShop find [options...] | [2.6.1+][2.6.1-Release-notes] | [Find][Perm] |
+| [Find](Find-feature) | `find` | /TradeShop find [options...] | [2.6.1+](2.6.1-Release-notes) | [Find][Perm] |
 
 ## [Other](Other-Commands.md)
 
