@@ -8,6 +8,7 @@
 | Admin              | tradeshop.`admin`           | `1`                            | [2.0.0+][2.0.0] |
 | Edit               | tradeshop.`edit`            | `0`                            | [2.0.0+][2.0.0] |
 | Info               | tradeshop.`info`            | `0`                            | [2.0.0+][2.0.0] |
+| Find               | tradeshop.`info.find`       | `0`                            | [2.6.1+][2.6.1] |
 | Manage Plugin      | tradeshop.`manage-plugin`   | `2`                            | [2.3.0+][2.3.0] |
 | Prevent Trade      | tradeshop.`prevent-trade`   | `-1`                           | [2.5.0+][2.5.0] |
 
